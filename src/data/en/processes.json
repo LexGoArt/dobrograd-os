@@ -3,42 +3,56 @@
   "slug": "monthly-cycle",
   "icon": "refresh",
   "title": "Monthly planning and closeout cycle",
-  "lead": "The main rhythm of site work: daily fact-tracking, weekly schedule review, planning by the 25th, submission by the 5th, PTD review by the 10th - payment follows.",
+  "lead": "The main rhythm of site work: daily fact-tracking, work orders every Tuesday, volumes by the 22nd, plan by the 25th, budget by the 30th/31st, act by the 5th, reconciliation by the 10th.",
   "warn": "Skip a step - payment stops.",
   "steps": [
    {
     "num": "1",
-    "day": "by the 25th",
-    "who": "Site Manager",
-    "what": "Submits to PTD the work plan (Б1) + schedule (Б2) + material needs (В1)",
-    "ifnot": "The month is not funded, materials are not ordered"
+    "day": "by the 22nd",
+    "who": "Site Manager / Site Foreman",
+    "what": "Submits to the Cost Engineer the work volumes for the next month (БА: list of works and volumes, without cost) and the works schedule (Б2)",
+    "ifnot": "Volumes and schedule not submitted by the 22nd - the month is not funded"
    },
    {
     "num": "2",
-    "day": "by the 28th",
-    "who": "PTD",
-    "what": "Reconciles the plan with the project, cost estimate and cumulative works register; forwards the requirement to Procurement",
-    "ifnot": "Delivery failure - PTD responsibility"
+    "day": "by the 25th",
+    "who": "Cost Engineer",
+    "what": "Prepares the work plan (Б1) with cost, materials, machinery, cost item codes and facility codes; on the 25th forwards Б1 and Б2 to the Finance Department. Approved by the Executive Director (or the person acting in that role)",
+    "ifnot": "Without an approved plan the month is not funded, materials are not ordered"
    },
    {
     "num": "3",
-    "day": "by the 5th",
-    "who": "Site Manager",
-    "what": "Submits the reporting package (Б3): certificate with 2 signatures + timesheets В5 + as-built documentation + delivery notes",
-    "ifnot": "One missing document - the package is not accepted"
+    "day": "by the 30th/31st",
+    "who": "Finance Department",
+    "what": "Prepares the overall budget (financial plan, ФП) for the next month; approved by the General Director, Site Managers receive their limits for information",
+    "ifnot": "An expense not provided for in the financial plan is not paid"
    },
    {
     "num": "4",
-    "day": "by the 10th",
-    "who": "PTD",
-    "what": "Reviews the package, reconciles it with the cumulative works register, forwards the technical verification note to the Head of Client's Service",
-    "ifnot": "Without the note, payment for the month is not confirmed"
+    "day": "by the 2nd–3rd",
+    "who": "Site Manager",
+    "what": "Submits to the Cost Engineer the documents for the past month: by the 2nd - the last work orders (НР), machinery timesheet (В5), fuel report (ПВ); by the 3rd - the reporting package (Б3)",
+    "ifnot": "One missing document - the package is not accepted"
    },
    {
     "num": "5",
+    "day": "by the 5th",
+    "who": "Cost Engineer",
+    "what": "Prepares the management act (УА) for the past month with a plan/actual block; approved by the General Director, copy - to the Finance Department",
+    "ifnot": "Without the УА, the plan/actual reconciliation and payment for the month are not confirmed"
+   },
+   {
+    "num": "6",
+    "day": "by the 10th",
+    "who": "PTD; Cost Control Specialist",
+    "what": "PTD forwards the technical verification note (Е3) to the Head of CS and updates the cumulative works register (Г5); the Cost Control Specialist reconciles plan/actual by codes based on the УА and ФП and reports to the General Director",
+    "ifnot": "Without the note, payment for the month is not confirmed"
+   },
+   {
+    "num": "7",
     "day": "after",
-    "who": "Head of CS + Finance",
-    "what": "Head of CS approves the certificates, Finance processes payment within limits",
+    "who": "Head of CS + Finance Department",
+    "what": "Head of CS approves the certificates, the Finance Department pays within the financial plan",
     "ifnot": ""
    }
   ],
@@ -49,25 +63,37 @@
     "Site foreman fills in the works log; the driver - the machinery timesheet (В5)"
    ],
    "weekly": [
+    "Tuesday by 13:00 - the Site Foreman submits material requests (В1) to the Procurement Dept, only within the approved plan",
+    "Tuesday by the end of the working day - the Site Manager / Site Foreman submits work orders (НР) to the Cost Engineer; the Cost Engineer checks only the composition and volumes of works",
+    "Wednesday by 16:00 - the Site Manager / Site Foreman submits the checked work orders together with the expense request (ЗВ) to the Finance Department; the Cost Engineer does not forward work orders to the Finance Department",
+    "The Finance Department compiles the general payment register within the financial plan. Work orders not checked by the Cost Engineer are not included in the register; the last work orders for the month - by the 2nd",
     "By 17:00 Friday - schedule plan-fact: \"On track\" or a written explanation from the PM",
     "By 17:00 - weekly photo report (every work item of the week photographed)",
     "By 18:00 - weekly machinery timesheets to PTD + delivery notes and certificates"
    ]
   },
   "errors": [
-   "Plan not submitted by the 25th - the month is not funded",
+   "Volumes and schedule not submitted by the 22nd - the month is not funded",
+   "Works without an approved (additional) estimate - not included in work orders, certificates or payment",
    "Incomplete package or missing signature - payment is not considered",
    "Overrun without explanation - the line item is not paid (Г9, Г8)",
    "Work performed to an outdated drawing revision - rework at the fault party's expense"
   ],
   "docs": [
-   "Б1",
+   "БА",
    "Б2",
+   "Б1",
+   "ФП",
    "В1",
+   "НР",
+   "ЗВ",
    "Б3",
    "В5",
-   "Е1",
-   "Е3"
+   "ПВ",
+   "УА",
+   "Е3",
+   "Г5",
+   "Е10"
   ]
  },
  {
@@ -140,7 +166,9 @@
    "No technical verification note for the month",
    "Works performed in suspended zones (Certificate Г4 in effect)",
    "Works performed without Change Request Г1 - unauthorized",
-   "A claim with withholding is in effect against the contractor (Г8)"
+   "A claim with withholding is in effect against the contractor (Г8)",
+   "No approved ДК for additional works",
+   "The expense is not provided for in the financial plan (ФП)"
   ],
   "errors": [
    "Payment bypassing the register - personal responsibility of the initiator and the performer",
@@ -156,8 +184,46 @@
    "Г1",
    "Г4",
    "Г8",
-   "В7"
-  ]
+   "В7",
+   "НР",
+   "ЗВ",
+   "ФП",
+   "ДК"
+  ],
+  "branch": {
+   "title": "Weekly branch: work orders",
+   "lead": "Alongside the monthly branch (package → verification note → Head of CS → payment), the work order branch runs every week.",
+   "steps": [
+    {
+     "num": "1",
+     "day": "Tuesday",
+     "who": "Site Manager",
+     "what": "Submits work orders (НР) to the Cost Engineer by the end of the working day",
+     "ifnot": ""
+    },
+    {
+     "num": "2",
+     "day": "Tuesday",
+     "who": "Cost Engineer",
+     "what": "Checks only the composition and volumes of works in the work order; does not forward work orders to the Finance Department",
+     "ifnot": "Work orders not checked by the Cost Engineer are not included in the register"
+    },
+    {
+     "num": "3",
+     "day": "Wednesday by 16:00",
+     "who": "Site Manager",
+     "what": "Submits the checked work orders (НР) together with the expense request (ЗВ) to the Finance Department",
+     "ifnot": ""
+    },
+    {
+     "num": "4",
+     "day": "after",
+     "who": "Finance Department",
+     "what": "Enters them into the general register and pays within the financial plan (ФП)",
+     "ifnot": "An expense outside the financial plan - only by a separate decision of the General Director"
+    }
+   ]
+  }
  },
  {
   "slug": "escalation",

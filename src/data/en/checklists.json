@@ -202,28 +202,28 @@
   "source": "Д3",
   "sections": [
    {
-    "title": "BY THE 25TH - NEXT MONTH'S PLAN",
+    "title": "BY THE 22ND - NEXT MONTH'S VOLUMES AND SCHEDULE",
     "items": [
      {
       "num": "1",
-      "text": "Next month's works plan submitted to PTD",
-      "meta": "by the 25th · Б1 → PTD"
+      "text": "Work volumes for the next month submitted to the Cost Engineer (works outside the cost estimate - separately)",
+      "meta": "by the 22nd · БА → Cost Engineer"
      },
      {
       "num": "2",
-      "text": "Works Schedule submitted together with the plan",
-      "meta": "by the 25th · Б2 → PTD"
-     },
-     {
-      "num": "3",
-      "text": "Consolidated material requirement with delivery dates submitted",
-      "meta": "by the 25th · В1 → PTD"
+      "text": "Works Schedule submitted together with the volumes",
+      "meta": "by the 22nd · Б2 → Cost Engineer"
      }
     ]
    },
    {
     "title": "ALL WEEKLY LOOSE ENDS CLOSED",
     "items": [
+     {
+      "num": "3",
+      "text": "Work orders for every Tuesday of the month checked by the Cost Engineer and submitted to the Finance Department on Wednesdays",
+      "meta": "every Tuesday / every Wednesday · НР, ЗВ"
+     },
      {
       "num": "4",
       "text": "Weekly plan-vs-actual statuses submitted for every Friday of the month (with explanations if behind schedule)",
@@ -262,32 +262,47 @@
     ]
    },
    {
-    "title": "BY THE 5TH - REPORTING PACKAGE FOR THE PAST MONTH",
+    "title": "BY THE 2ND-3RD - DOCUMENTS FOR THE PAST MONTH",
     "items": [
      {
       "num": "11",
-      "text": "Works Completion Certificate filled in, item names per the cost estimate",
-      "meta": "by the 5th · Б3, 'Act' sheet"
+      "text": "Last work orders for the month submitted to the Cost Engineer",
+      "meta": "by the 2nd · НР → Cost Engineer"
      },
      {
       "num": "12",
-      "text": "Certificate signed by the Site Manager",
-      "meta": "by the 5th · Б3"
+      "text": "Machinery timesheet for the month with engine hours allocated by facility submitted",
+      "meta": "by the 2nd · В5 → Cost Engineer"
      },
      {
       "num": "13",
-      "text": "Certificate signed by Technical Supervision",
-      "meta": "by the 5th · Б3"
+      "text": "Fuel report with receipts, allocated by facility, submitted",
+      "meta": "by the 2nd · ПВ → Cost Engineer"
      },
      {
       "num": "14",
-      "text": "Б3 package checklist fully completed (all 10 checkboxes)",
-      "meta": "by the 5th · Б3, 'Checklist'"
+      "text": "Reporting package: delivery notes, subcontractor and service certificates, other expenses, as-built documentation",
+      "meta": "by the 3rd · Б3 → Cost Engineer"
      },
      {
       "num": "15",
-      "text": "Package submitted to PTD",
-      "meta": "by the 5th · Б3 → PTD"
+      "text": "Certificate signed by the Site Manager and Technical Supervision",
+      "meta": "by the 3rd · Б3"
+     },
+     {
+      "num": "16",
+      "text": "Б3 package checklist fully completed",
+      "meta": "by the 3rd · Б3, 'Checklist'"
+     }
+    ]
+   },
+   {
+    "title": "BY THE 5TH - MANAGEMENT ACT",
+    "items": [
+     {
+      "num": "17",
+      "text": "The Cost Engineer has prepared the management act (УА) with a plan/actual block; site data is available to explain variances",
+      "meta": "by the 5th · УА → General Director"
      }
     ]
    }
@@ -409,11 +424,11 @@
  {
   "id": "vtv",
   "title": "PTD Verification Checklist (plan and reporting package)",
-  "intro": "Internal PTD tool. Filled in for every plan (Block A, by the 28th) and every reporting package (Block Б, by the 10th).",
+  "intro": "Internal PTD tool. Under order Е10 the monthly plan is checked by the Cost Engineer (by the 25th); Block A - for reference, to reconcile with the design. Block B - for every reporting package (by the 10th).",
   "source": "Е1",
   "sections": [
    {
-    "title": "BLOCK A. MONTHLY PLAN VERIFICATION (by the 28th)",
+    "title": "BLOCK A. RECONCILING THE MONTHLY PLAN WITH THE DESIGN (for reference, plan - by the 25th)",
     "items": [
      {
       "num": "1",

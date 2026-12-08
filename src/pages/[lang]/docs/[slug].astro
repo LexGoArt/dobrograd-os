@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Blocks from '../../../components/Blocks.astro';
 import DocChip from '../../../components/DocChip.astro';
 import StatusBadge from '../../../components/StatusBadge.astro';
+import { autolink } from '../../../lib/autolink.js';
 import { LANGS, getData, t } from '../../../lib/data.js';
 
 export function getStaticPaths() {
@@ -13,7 +14,8 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const { doc } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const { docs } = getData(lang);
+const { docs, dict } = getData(lang);
+const opts = { base, lang, dict: dict.indexes, terms: dict.terms, selfIndex: doc.index };
 const L = (p) => `${base}${lang}/${p}`;
 const related = doc.related.map((idx) => docs.find((d) => d.index === idx)).filter(Boolean);
 const isChecklistDoc = ['Д1','Д2','Д3','Д4'].includes(doc.index);
@@ -54,6 +56,13 @@ const checklistId = { 'Д1': 'd1', 'Д2': 'd2', 'Д3': 'd3', 'Д4': 'd4' }[doc.i
       <div class="mt-3 rounded-2xl border-l-4 border-(--color-stop) bg-(--color-stop-bg) p-4">
         <p class="text-[11px] font-bold uppercase tracking-wider text-(--color-stop)">{t(lang, 'docs.sanction')}</p>
         <p class="mt-1 text-[14px] font-medium leading-snug">{doc.sanction}</p>
+      </div>
+    )}
+
+    {doc.note && (
+      <div class="mt-3 rounded-2xl border-l-4 border-(--color-accent) bg-(--color-wash) p-4">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-(--color-accent)">{t(lang, 'docs2.note')}</p>
+        <p class="mt-1 text-[14px] font-medium leading-snug" set:html={autolink(doc.note, opts)} />
       </div>
     )}
 

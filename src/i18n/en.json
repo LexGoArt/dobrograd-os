@@ -120,7 +120,7 @@
         "cta": "To processes"
       }
     ],
-    "allRolesBtn": "See all 14 roles",
+    "allRolesBtn": "See all 17 roles",
     "nowTitle": "Current right now",
     "nowNearest": "nearest deadline",
     "nowResp": "Owner",
@@ -183,7 +183,7 @@
       "tCheck": "Checklists",
       "tCheckT": "With ticks and progress.",
       "tCal": "Calendar",
-      "tCalT": "Plan by the 25th, report pack by the 5th.",
+      "tCalT": "Volumes by the 22nd, plan by the 25th, budget by the 30th/31st, act by the 5th.",
       "now": "Happening now.",
       "mottoNote": "The customer service golden rule.",
       "prev": "Back",
@@ -193,9 +193,24 @@
   "cycle": {
     "steps": [
       {
+        "day": "by 22nd",
+        "title": "Volumes and schedule",
+        "text": "The site submits work volumes and the schedule for the next month to the Cost Engineer",
+        "links": [
+          [
+            "БА",
+            "ba"
+          ],
+          [
+            "Б2",
+            "b2"
+          ]
+        ]
+      },
+      {
         "day": "by 25th",
-        "title": "Monthly plan",
-        "text": "The site submits the plan, schedule and material needs",
+        "title": "Costed plan",
+        "text": "The Cost Engineer prepares the plan with codes and forwards it to Finance; approved by the Executive Director",
         "links": [
           [
             "Б1",
@@ -204,55 +219,79 @@
           [
             "Б2",
             "b2"
-          ],
-          [
-            "В1",
-            "v1"
           ]
         ]
       },
       {
-        "day": "by 28th",
-        "title": "PTD review",
-        "text": "Check against the design, estimate and cumulative register",
+        "day": "by 30th/31st",
+        "title": "Monthly budget",
+        "text": "Finance prepares the financial plan; approved by the General Director",
         "links": [
           [
-            "Е1",
-            "e1"
+            "ФП",
+            "fp"
+          ]
+        ]
+      },
+      {
+        "day": "by 2nd–3rd",
+        "title": "Monthly documents",
+        "text": "Work orders, machinery timesheet, fuel (by the 2nd) and the reporting package (by the 3rd) - to the Cost Engineer",
+        "links": [
+          [
+            "НР",
+            "nr"
+          ],
+          [
+            "В5",
+            "v5"
+          ],
+          [
+            "ПВ",
+            "pv"
+          ],
+          [
+            "Б3",
+            "b3"
           ]
         ]
       },
       {
         "day": "by 5th",
-        "title": "Closing package",
-        "text": "Signed acceptance act + timesheets + as-built records",
+        "title": "Management act",
+        "text": "The Cost Engineer prepares the УА with a plan/actual block",
         "links": [
           [
-            "Б3",
-            "b3"
-          ],
-          [
-            "В5",
-            "v5"
+            "УА",
+            "ua"
           ]
         ]
       },
       {
         "day": "by 10th",
-        "title": "Verification note",
-        "text": "PTD verifies the package and reports to the Head of CS",
+        "title": "Note and reconciliation",
+        "text": "PTD - technical verification note; cost control - plan/actual reconciliation by codes",
         "links": [
           [
             "Е3",
             "e3"
+          ],
+          [
+            "Г5",
+            "g5"
           ]
         ]
       },
       {
         "day": "after",
         "title": "Payment",
-        "text": "Head of CS approves the acts, finance pays within limits",
-        "links": [],
+        "text": "Head of CS approves the acts, Finance pays within the financial plan",
+        "links": [
+          [
+            "ФП",
+            "fp"
+          ]
+        ],
         "accent": true
       }
     ],
@@ -325,15 +364,19 @@
   },
   "mindmap": {
     "center": "Monthly rhythm of the block",
-    "centerSub": "25 → 28 → 5 → 10 → payment",
+    "centerSub": "22 → 25 → 30/31 → 2–3 → 5 → 10 → payment",
     "branches": [
       {
         "icon": "calendar",
         "color": "#2F6690",
-        "title": "Planning - by the 25th",
+        "title": "Planning - by the 22nd and 25th",
         "items": [
           {
-            "text": "Plan Б1 + schedule Б2 + materials В1 to PTD",
+            "text": "Volumes БА + schedule Б2 to the Cost Engineer by the 22nd",
+            "href": "docs/ba/"
+          },
+          {
+            "text": "Plan Б1 with codes by the 25th, budget ФП by the 30th/31st",
             "href": "docs/b1/"
           },
           {
@@ -348,7 +391,7 @@
         "title": "Procurement",
         "items": [
           {
-            "text": "PTD issues specifications for Procurement",
+            "text": "Requests В1 every Tuesday by 13:00 - only within the plan",
             "href": "roles/zakupivli/"
           },
           {
@@ -374,14 +417,14 @@
       {
         "icon": "refresh",
         "color": "#2F5061",
-        "title": "Closing - by 5th and 10th",
+        "title": "Closing - by 2nd-3rd, 5th and 10th",
         "items": [
           {
-            "text": "Signed package Б3 → PTD review",
-            "href": "docs/b3/"
+            "text": "Documents НР, В5, ПВ, Б3 → УА by the 5th",
+            "href": "docs/ua/"
           },
           {
-            "text": "Verification note is the payment filter",
+            "text": "PTD note and plan/actual reconciliation by the 10th",
             "href": "docs/e3/"
           }
         ]
@@ -392,11 +435,11 @@
         "title": "Payment",
         "items": [
           {
-            "text": "Only via the payment register, within limits",
+            "text": "Only within the financial plan; work orders - after the Cost Engineer",
             "href": "processes/payment/"
           },
           {
-            "text": "6 stop conditions: no contract, signature, note…",
+            "text": "No approved estimate - works are not paid",
             "stop": true
           }
         ]
@@ -553,34 +596,46 @@
   },
   "cycleDetails": [
     {
-      "role": "Site Manager",
+      "role": "Site Manager / Site Foreman",
       "inputs": "Estimate, cumulative register, design",
-      "result": "Approved monthly plan",
-      "next": "PTD reviews the plan by the 28th"
+      "result": "Volumes (БА) and schedule (Б2) with the Cost Engineer",
+      "next": "The Cost Engineer prepares the costed plan by the 25th"
     },
     {
-      "role": "PTD",
-      "inputs": "Plan Б1+Б2+В1 from the site",
-      "result": "Plan approved, materials ordered",
-      "next": "The site works, weekly statuses on Fridays"
+      "role": "Cost Engineer",
+      "inputs": "Volumes БА + schedule Б2 from the site",
+      "result": "Plan Б1 with codes approved and forwarded to Finance",
+      "next": "Finance prepares the budget by the 30th/31st"
+    },
+    {
+      "role": "Finance Department",
+      "inputs": "Plan Б1 + schedule Б2",
+      "result": "Financial plan approved, limits communicated to the sites",
+      "next": "The site works; work orders every Tuesday and Wednesday"
     },
     {
       "role": "Site Manager",
-      "inputs": "Acts, timesheets В5, CWA certificates, delivery notes",
-      "result": "Full closing package at PTD",
-      "next": "PTD verifies the package by the 10th"
+      "inputs": "Work orders, timesheets В5, fuel, delivery notes, acts",
+      "result": "Monthly documents with the Cost Engineer",
+      "next": "The Cost Engineer prepares the УА by the 5th"
     },
     {
-      "role": "PTD",
-      "inputs": "Closing package Б3",
-      "result": "Verification note to the Head of CS",
+      "role": "Cost Engineer",
+      "inputs": "The site's documents for the month",
+      "result": "Management act with plan/actual",
+      "next": "PTD note and plan/actual reconciliation by the 10th"
+    },
+    {
+      "role": "PTD; cost control",
+      "inputs": "УА, financial plan, cumulative register",
+      "result": "Verification note + reconciliation by codes",
       "next": "Head of CS approves the acts"
     },
     {
-      "role": "Head of CS + finance",
-      "inputs": "Verification note, approved acts",
-      "result": "Payment executed",
-      "next": "New cycle - plan by the 25th"
+      "role": "Head of CS + Finance",
+      "inputs": "Note, reconciliation, register",
+      "result": "Payment within the financial plan",
+      "next": "New cycle: volumes by the 22nd"
     }
   ],
   "role": {
@@ -595,7 +650,8 @@
     "copyLink": "Copy link",
     "copied": "Link copied",
     "report": "Report an issue",
-    "noFile": "No file"
+    "noFile": "No file",
+    "note": "Changes under the order"
   },
   "help": {
     "title": "How the portal works",

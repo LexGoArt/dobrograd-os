@@ -1,7 +1,8 @@
 // Автолінковка індексів документів у тексті (ядро продукту).
 // Працює на етапі збірки: текст -> безпечний HTML з <a class="doclink">.
 
-const IDX_RE = /(?<![А-ЯІЇЄҐа-яіїєґA-Za-z0-9-])(Б[1-3]|В[1-7]|Г[1-9]|Д[1-5]|Е[1-9])(?![0-9А-ЯІЇЄҐа-яіїєґA-Za-z-])/g;
+// Коди форм; з наказу Е10 (07.12.2026) - також БА, ФП, НР, ЗВ, ПВ, УА, ДК і Е10.
+const IDX_RE = /(?<![А-ЯІЇЄҐа-яіїєґA-Za-z0-9-])(Е10|Б[1-3]|В[1-7]|Г[1-9]|Д[1-5]|Е[1-9]|БА|ФП|НР|ЗВ|ПВ|УА|ДК)(?![0-9А-ЯІЇЄҐа-яіїєґA-Za-z-])/g;
 const DOD_A_RE = /(Додаток А|Дод\. А)(?![0-9А-ЯІЇЄҐа-яіїєґ])/g;
 
 const esc = (s) => s
@@ -23,7 +24,7 @@ export function autolink(text, { base, lang, dict, selfIndex = null, terms = {} 
 
   html = html.replace(IDX_RE, (m) => {
     if (m === selfIndex || !dict[m]) return m;
-    return `<a class="doclink" href="${href(translit(m))}" title="${esc(dict[m].name)}">${m}</a>`;
+    return `<a class="doclink" href="${href(dict[m].slug ?? translit(m))}" title="${esc(dict[m].name)}">${m}</a>`;
   });
   html = html.replace(DOD_A_RE, (m) => {
     if (selfIndex === 'А') return m;

@@ -4,6 +4,7 @@ import Icon from '../../../components/Icon.astro';
 import DocChip from '../../../components/DocChip.astro';
 import { autolink } from '../../../lib/autolink.js';
 import { LANGS, getData, t } from '../../../lib/data.js';
+import { hasRolePic } from '../../../lib/rolepic.js';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) =>
@@ -50,7 +51,9 @@ const anchors = [
     <div class="relative mx-auto max-w-6xl px-4 py-10 md:px-8">
       <div class="flex items-start gap-5">
         <span class="block h-24 w-24 shrink-0 overflow-hidden rounded-full border border-(--color-line) bg-[radial-gradient(circle_at_50%_38%,#eef4f8_0%,var(--color-wash)_72%)]">
-          <img src={`${base}img/role-${role.slug}.webp`} alt="" width="96" height="96" class="h-full w-full object-cover object-[center_10%]" />
+          {hasRolePic(role.slug)
+            ? <img src={`${base}img/role-${role.slug}.webp`} alt="" width="96" height="96" class="h-full w-full object-cover object-[center_10%]" />
+            : <span class="grid h-full w-full place-items-center text-(--color-accent)"><Icon name={role.icon} size={36} /></span>}
         </span>
         <div class="min-w-0">
           <p class="text-[11.5px] font-bold uppercase tracking-widest text-(--color-mute)">{t(lang, `roles.groups.${role.group}`)}</p>

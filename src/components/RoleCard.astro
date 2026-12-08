@@ -2,6 +2,7 @@
 // Картка ролі з людиною-піктограмою (обраний Alex варіант «Б»).
 import Icon from './Icon.astro';
 import { t } from '../lib/data.js';
+import { hasRolePic } from '../lib/rolepic.js';
 const { role, lang, delay = 0 } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const pic = `${base}img/role-${role.slug}.webp`;
@@ -9,8 +10,9 @@ const pic = `${base}img/role-${role.slug}.webp`;
 <a href={`${base}${lang}/roles/${role.slug}/`} data-reveal style={`--reveal-delay:${delay}ms`}
    title={role.title} class="role-card group block rounded-2xl border border-(--color-line) bg-white p-5 pt-6 text-center transition-all duration-300 hover:-translate-y-1.5 hover:border-(--color-accent) hover:shadow-xl hover:shadow-slate-200/70">
   <span class="mx-auto block h-[104px] w-[104px] overflow-hidden rounded-full bg-[radial-gradient(circle_at_50%_38%,#eef4f8_0%,var(--color-wash)_72%)]">
-    <img src={pic} alt="" width="104" height="104" loading="lazy"
-         class="role-pic h-full w-full object-cover object-[center_10%]" />
+    {hasRolePic(role.slug)
+      ? <img src={pic} alt="" width="104" height="104" loading="lazy" class="role-pic h-full w-full object-cover object-[center_10%]" />
+      : <span class="role-pic grid h-full w-full place-items-center text-(--color-accent)"><Icon name={role.icon} size={40} /></span>}
   </span>
   <span class="mt-3.5 block font-[family-name:var(--font-display)] text-[15px] font-bold leading-snug text-(--color-brand)">{role.cardName}</span>
   <span class="mt-1 block min-h-[36px] text-[13px] leading-snug text-(--color-mute)">{role.short}</span>

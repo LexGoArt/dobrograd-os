@@ -1,6 +1,8 @@
 ---
 const { index, size = 'md' } = Astro.props;
-const group = index[0];
+// нові коди наказу Е10 належать до груп Б і Г, хоча починаються з інших літер
+const GROUP_OF = { 'БА': 'Б', 'ФП': 'Б', 'НР': 'Б', 'ЗВ': 'Б', 'ПВ': 'Б', 'УА': 'Б', 'ДК': 'Г' };
+const group = GROUP_OF[index] ?? index[0];
 const tints = {
   'А': 'bg-slate-100 text-slate-700',
   'Б': 'bg-[#e8eff5] text-(--color-brand)',
@@ -13,5 +15,6 @@ const tints = {
 <span class:list={[
   'chip inline-grid shrink-0 place-items-center rounded-lg',
   size === 'lg' ? 'h-12 w-12 text-lg' : size === 'md' ? 'h-9 w-9 text-[13px]' : 'h-7 w-7 text-[11px]',
+  index.length > 2 && 'tracking-[-0.04em]',
   tints[group] ?? tints['А'],
 ]}>{index}</span>

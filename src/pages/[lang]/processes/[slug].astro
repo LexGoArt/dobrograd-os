@@ -63,6 +63,33 @@ const procDocs = proc.docs.map((idx) => docs.find((d) => d.index === idx)).filte
         ))}
       </ol>
 
+      {proc.branch && (
+        <div class="mt-10">
+          <h2 class="text-[16px] font-extrabold text-(--color-brand)">{proc.branch.title}</h2>
+          {proc.branch.lead && <p class="mt-1 text-[13.5px] text-(--color-ink-2)">{proc.branch.lead}</p>}
+          <ol class="relative mt-5 space-y-4 before:absolute before:bottom-6 before:left-[19px] before:top-6 before:w-px before:bg-(--color-line)">
+            {proc.branch.steps.map((s, si) => (
+              <li class="relative flex gap-4" data-reveal style={`--reveal-delay:${Math.min(si, 5) * 70}ms`}>
+                <span class="z-10 grid h-10 w-10 shrink-0 place-items-center rounded-full border-2 border-(--color-brand) bg-white text-[14px] font-extrabold text-(--color-brand) ring-4 ring-(--color-paper)">{s.num}</span>
+                <div class="min-w-0 flex-1 rounded-2xl border border-(--color-line) bg-white p-5">
+                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <p class="text-[13px] font-bold text-(--color-accent)">{s.who}</p>
+                    {s.day && <span class="chip rounded-full bg-(--color-wash) px-2.5 py-0.5 text-[11px] font-bold text-(--color-brand)">{s.day}</span>}
+                  </div>
+                  <p class="mt-1.5 text-[14px] leading-relaxed" set:html={A(s.what)} />
+                  {s.ifnot && (
+                    <p class="mt-2.5 flex items-start gap-2 rounded-lg bg-(--color-stop-bg) px-3 py-2 text-[12.5px] font-medium text-(--color-stop)">
+                      <Icon name="alert" size={13} class="mt-0.5 shrink-0" />
+                      <span set:html={A(s.ifnot)} />
+                    </p>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+
       {proc.rhythm && (
         <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
           {[['daily', proc.rhythm.daily], ['weekly', proc.rhythm.weekly]].map(([key, items]) => (

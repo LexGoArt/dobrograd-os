@@ -589,7 +589,7 @@
       "Project Manager - tasks, schedule, issues, reporting.",
       "Site Foreman - daily work execution, crews, quality, volumes.",
       "Mechanic - equipment, fuel, engine hours, downtime.",
-      "PTD - work orders, certificates, as-built documentation, volumes, monthly packages (by the 25th and by the 5th).",
+      "Cost Engineer - БА volumes and Б2 schedule by the 22nd, НР work orders every Tuesday, documents for the month by the 2nd-3rd.",
       "Contractors / Crews - work front, inventory items, deadlines, responsibility."
      ]
     },
@@ -723,7 +723,7 @@
       ],
       [
        "Site Manager",
-       "Schedule compliance, deviations up to 5 business days; as-built documentation in parallel with works; plan by the 25th and report package by the 5th - no violations."
+       "Schedule compliance, deviations up to 5 business days; as-built documentation in parallel with works; volumes and schedule by the 22nd, work orders weekly, documents for the month by the 2nd-3rd - no violations."
       ],
       [
        "Mechanic",
@@ -1190,7 +1190,7 @@
      "items": [
       "A daily site summary instead of a daily meeting: headcount by 8:30, photos throughout the day, progress and issues - in the Telegram chat with Head of CS.",
       "Photo documentation - per checklist (App. Д4): general view, concealed works, reinforcement, engineering systems, details, dated. Mandatory before closing a Concealed Works Acceptance Certificate.",
-      "The monthly cycle is the law: plan by the 25th, reporting package by the 5th, PTD verification note by the 10th (see \"Monthly cycle\").",
+      "The monthly cycle is the law: volumes by the 22nd, plan by the 25th, budget by the 30th/31st, documents by the 2nd-3rd, УА by the 5th, verification note and reconciliation by the 10th (order Е10).",
       "Reports are generated from system exports for the period, not rewritten by hand - less manual work, fewer errors.",
       "A request left unanswered within the standard term is escalated automatically (see \"Overdue escalation\") - no need to \"remind anyone personally.\"",
       "A project without a complete startup package is not passed into execution (see \"Startup package\"). Started without the package - the works are unauthorized."
@@ -1621,7 +1621,7 @@
      "t": "ul",
      "items": [
       "Materials needed → Site Foreman / Site Manager submits a request (App. В1) tied to the monthly plan → response within 2 business days → delivery by the deadline stated in the request.",
-      "Together with the monthly plan (by the 25th), the site submits a consolidated materials requirement with delivery deadlines - Procurement orders in advance, not \"yesterday\".",
+      "The consolidated materials requirement is part of plan Б1 (Cost Engineer, by the 25th); current requests В1 - every Tuesday by 13:00 within the plan - Procurement orders in advance, not \"yesterday\".",
       "Every delivery arrives with quality documents (certificates, data sheets). Without documents, material is not accepted into works under acceptance certificates."
      ]
     },
@@ -1802,12 +1802,12 @@
       [
        "Monthly work plan + execution schedule",
        "Site Manager → PTD",
-       "by the 25th"
+       "by the 22nd (volumes БА + Б2) / by the 25th (plan Б1, Cost Engineer)"
       ],
       [
        "Monthly reporting package (certificate, equipment timesheet, as-built documentation)",
        "Site Manager → PTD",
-       "by the 5th"
+       "by the 3rd (Б3 to the Cost Engineer)"
       ],
       [
        "Concealed Works Acceptance Certificate",
@@ -2126,14 +2126,14 @@
        "Next month's work plan + schedule + material requirements",
        "Site Manager",
        "PTD",
-       "By the 25th",
+       "By the 25th - prepared by the Cost Engineer (volumes and schedule from the site - by the 22nd)",
        "App. Б1, Б2, В1"
       ],
       [
        "Monthly reporting package (certificate + timesheets + as-built docs + delivery notes, certificates)",
        "Site Manager",
        "PTD",
-       "By the 5th of the following month",
+       "By the 3rd of the following month - to the Cost Engineer",
        "App. Б3, В5"
       ],
       [
@@ -2177,7 +2177,7 @@
     },
     {
      "t": "p",
-     "text": "This is the main rhythm of site work. It's simple: record the facts daily, reconcile the schedule weekly, plan next month by the 25th, submit last month by the 5th, PTD checks it by the 10th, then payment follows. Skip a step and the money stops."
+     "text": "This is the main rhythm of site work (order Е10): record the facts daily, work orders every Tuesday, volumes by the 22nd, plan by the 25th, budget by the 30th/31st, documents by the 2nd-3rd, act by the 5th, reconciliation by the 10th, then payment follows. Skip a step and the money stops."
     },
     {
      "t": "h",
@@ -2211,11 +2211,13 @@
     {
      "t": "ol",
      "items": [
-      "By the 25th - the Site Manager submits to PTD the work plan for the next month (App. Б1) + schedule (App. Б2) + material requirements with delivery dates. No plan means the next month is not funded and materials are not ordered.",
-      "By the 28th - PTD reconciles the plan against the design, cost estimate and cumulative works register, and forwards the material requirements to Procurement.",
-      "By the 5th of the following month - the Site Manager submits the reporting package for the past month (App. Б3): work completion certificate signed by the Site Manager and Technical Supervision + equipment timesheets + as-built documentation (concealed works acceptance certificates, certificates, drawings) + delivery notes. If one document is missing, the package is not accepted.",
-      "By the 10th - PTD checks the package, reconciles it with the cumulative works register, and sends the technical verification note to the Head of Client's Service. This is a filter: if PTD finds overruns or unexplained work, the package is sent back for revision.",
-      "After the technical verification note - the Head of Client's Service approves the certificates, and Finance processes payment (within the limits set out in the \"Authority Matrix\" section)."
+      "By the 22nd - the Site Manager / Site Foreman submits to the Cost Engineer the work volumes for the next month (БА) + schedule (App. Б2). Not submitted - the next month is not funded.",
+      "By the 25th - the Cost Engineer prepares the work plan (App. Б1) with cost, materials, machinery and codes and forwards it to the Finance Department; approved by the Executive Director (or the person acting in that role).",
+      "By the 30th/31st - the Finance Department prepares the overall budget (financial plan, ФП); approved by the General Director.",
+      "Every Tuesday - work orders (НР) to the Cost Engineer; every Wednesday by 16:00 - checked work orders + expense request (ЗВ) to the Finance Department.",
+      "By the 2nd-3rd - the Site Manager submits to the Cost Engineer the documents for the past month: work orders, machinery timesheet, fuel report (by the 2nd), reporting package App. Б3 (by the 3rd).",
+      "By the 5th - the Cost Engineer prepares the management act (УА) with a plan/actual block; approved by the General Director.",
+      "By the 10th - PTD sends the technical verification note to the Head of Client's Service; the Cost Control Specialist reconciles plan/actual by codes based on the УА and ФП."
      ]
     },
     {

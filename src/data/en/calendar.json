@@ -54,10 +54,37 @@
    "note": "Daily photos and summaries go to the Telegram chat (we do not load photos into Worksection). The chat with the Head of CS is the official channel for daily reporting."
   },
   {
-   "rhythm": "WEEKLY (FRIDAY)",
+   "rhythm": "WEEKLY (TUESDAY, WEDNESDAY, FRIDAY)",
    "items": [
     {
      "num": "6",
+     "what": "Material requests - only within the approved plan",
+     "from": "Foreman",
+     "to": "Procurement Dept",
+     "term": "Tuesday by 13:00",
+     "form": "В1",
+     "sanction": "A request above the plan is not executed - only via a plan adjustment"
+    },
+    {
+     "num": "7",
+     "what": "Work orders for checking the composition and volumes of works",
+     "from": "Site Manager / Foreman",
+     "to": "Cost Engineer",
+     "term": "Tuesday, by the end of the working day",
+     "form": "НР",
+     "sanction": "Work orders not checked by the Cost Engineer are not included in the register"
+    },
+    {
+     "num": "8",
+     "what": "Checked work orders + expense request (general payment register)",
+     "from": "Site Manager / Foreman",
+     "to": "Finance Department",
+     "term": "Wednesday by 16:00",
+     "form": "НР, ЗВ",
+     "sanction": "Not submitted by 16:00 - payment moves to the following week"
+    },
+    {
+     "num": "9",
      "what": "Schedule plan-vs-actual: on schedule - mark \"On track\"; behind schedule - written explanation of causes and a catch-up plan (free form)",
      "from": "Site Manager",
      "to": "Project Manager",
@@ -66,7 +93,7 @@
      "sanction": "A week without a status update - the week's works are not accepted for closeout; the matter is escalated to a meeting requiring personal attendance"
     },
     {
-     "num": "7",
+     "num": "10",
      "what": "Weekly photo report: every work item of the week photographed with date and zone reference",
      "from": "Site Manager",
      "to": "Head of CS, PM",
@@ -75,7 +102,7 @@
      "sanction": "Works without a photo report are not accepted for closeout"
     },
     {
-     "num": "8",
+     "num": "11",
      "what": "Weekly machinery timesheets signed by the Site Manager",
      "from": "Site Manager",
      "to": "PTD",
@@ -84,7 +111,7 @@
      "sanction": "Machinery time and fuel are not written off until timesheets are submitted"
     },
     {
-     "num": "9",
+     "num": "12",
      "what": "Delivery notes + certificates for the week's materials",
      "from": "Site Manager",
      "to": "PTD",
@@ -93,7 +120,7 @@
      "sanction": "Materials without documents are not applied to works under acceptance certificates; Concealed Works Acceptance Certificates are not closed"
     },
     {
-     "num": "10",
+     "num": "13",
      "what": "Report on schedule execution across the portfolio",
      "from": "Project Manager",
      "to": "Head of CS",
@@ -102,7 +129,7 @@
      "sanction": "Escalation under the \"Overdue Escalation\" section"
     },
     {
-     "num": "11",
+     "num": "14",
      "what": "Risk register update",
      "from": "Project Manager",
      "to": "Head of CS",
@@ -117,34 +144,61 @@
    "rhythm": "MONTHLY (CLOSEOUT CYCLE)",
    "items": [
     {
-     "num": "12",
-     "what": "Work plan for the next month + schedule + material requirements with deadlines",
+     "num": "15",
+     "what": "Volumes and schedule for the next month",
      "from": "Site Manager",
-     "to": "PTD",
+     "to": "Cost Engineer",
+     "term": "by the 22nd",
+     "form": "БА, Б2",
+     "sanction": "Volumes and schedule not submitted by the 22nd - the month is not financed"
+    },
+    {
+     "num": "16",
+     "what": "Work plan with cost, cost item codes and facility codes; approved by the Executive Director (or the person acting in that role)",
+     "from": "Cost Engineer",
+     "to": "Finance Department",
      "term": "by the 25th",
-     "form": "Б1, Б2, В1",
-     "sanction": "No plan - the month is not financed, materials are not ordered"
+     "form": "Б1, Б2",
+     "sanction": "No approved plan - the month is not financed, materials are not ordered"
     },
     {
-     "num": "13",
-     "what": "Plan review: reconciliation with the project, cost estimate, and cumulative register; ordering materials",
-     "from": "PTD",
-     "to": "Procurement Dept",
-     "term": "by the 28th",
-     "form": "-",
-     "sanction": "Supply failure is the responsibility of PTD"
+     "num": "17",
+     "what": "Overall budget (financial plan) for the next month; approved by the General Director",
+     "from": "Finance Department",
+     "to": "General Director; Site Managers - for information (limits)",
+     "term": "by the 30th/31st",
+     "form": "ФП",
+     "sanction": "An expense outside the financial plan is not paid"
     },
     {
-     "num": "14",
-     "what": "Reporting package: certificate (2 signatures) + timesheets + as-built documentation + delivery notes and certificates",
+     "num": "18",
+     "what": "Last work orders for the month, machinery timesheet for the month allocated by facility, fuel report with receipts",
      "from": "Site Manager",
-     "to": "PTD",
-     "term": "by the 5th",
-     "form": "Б3 + В5",
+     "to": "Cost Engineer",
+     "term": "by the 2nd",
+     "form": "НР, В5, ПВ",
+     "sanction": "Work orders, machinery and fuel without documents are not closed in the month"
+    },
+    {
+     "num": "19",
+     "what": "Reporting package: delivery notes, subcontractor and service certificates, other expenses, as-built documentation",
+     "from": "Site Manager",
+     "to": "Cost Engineer (copy - PTD)",
+     "term": "by the 3rd",
+     "form": "Б3",
      "sanction": "If one document or signature is missing, the package is not accepted and payment is not considered"
     },
     {
-     "num": "15",
+     "num": "20",
+     "what": "Management act for the past month with a plan/actual block",
+     "from": "Cost Engineer",
+     "to": "General Director, Finance Department",
+     "term": "by the 5th",
+     "form": "УА",
+     "sanction": "Without the УА, the plan/actual reconciliation and payment for the month are not confirmed"
+    },
+    {
+     "num": "21",
      "what": "Technical Verification Note: reconciliation of works, materials, and machinery against the plan and norms",
      "from": "PTD",
      "to": "Head of CS",
@@ -153,17 +207,17 @@
      "sanction": "Without the Technical Verification Note, the month's payment is not confirmed"
     },
     {
-     "num": "16",
-     "what": "Budget variance report: line item / plan / actual / reason",
-     "from": "Cost Engineer",
-     "to": "Head of CS",
+     "num": "22",
+     "what": "Plan/actual reconciliation by cost item and facility codes (based on the УА and ФП)",
+     "from": "Cost Control Specialist",
+     "to": "General Director",
      "term": "by the 10th",
      "form": "register",
      "sanction": "An unexplained variance blocks payments under that line item"
     },
     {
-     "num": "17",
-     "what": "Cumulative Works Register update",
+     "num": "23",
+     "what": "Cumulative Works Register update (data source - the УА for the past month)",
      "from": "PTD",
      "to": "-",
      "term": "by the 10th",
@@ -171,13 +225,13 @@
      "sanction": "Protection against double closeouts is the responsibility of PTD"
     }
    ],
-   "note": "Payment chain: package (by the 5th) → PTD review (by the 10th) → Technical Verification Note → approval by Head of CS → payment within the Policy's limits."
+   "note": "Payment chain: documents (by the 2nd-3rd) → УА (by the 5th) → Technical Verification Note and plan/actual reconciliation (by the 10th) → approval by Head of CS → payment within the financial plan. Work orders - weekly: Tuesday to the Cost Engineer, Wednesday to the Finance Department."
   },
   {
    "rhythm": "AS EVENTS OCCUR",
    "items": [
     {
-     "num": "18",
+     "num": "24",
      "what": "Laboratory test report (concrete at 3/7/28 days, soil, mortar)",
      "from": "Lab Technician",
      "to": "Technical Supervision, Head of CS; copy - PTD",
@@ -186,7 +240,7 @@
      "sanction": "Concealed Works Acceptance Certificates and structure acceptance are not closed without the report"
     },
     {
-     "num": "19",
+     "num": "25",
      "what": "Concealed Works Acceptance Certificate + photos + original certificates",
      "from": "Site Manager → Technical Supervision",
      "to": "PTD",
@@ -195,16 +249,25 @@
      "sanction": "Works closed without authorization; may be reopened at the contractor's expense"
     },
     {
-     "num": "20",
-     "what": "Change Request (unforeseen works, change in budget / timeline / project)",
+     "num": "26",
+     "what": "Change Request (unforeseen works, change in budget / timeline / project) + additional estimate ДК within 3 business days, approval by the General Director",
      "from": "Initiator",
      "to": "Head of CS",
      "term": "before works begin",
-     "form": "Г1",
-     "sanction": "Works without a Change Request are unauthorized and not paid"
+     "form": "Г1, ДК",
+     "sanction": "Works without an approved ДК are unauthorized and not paid"
     },
     {
-     "num": "21",
+     "num": "27",
+     "what": "Additional estimate for emergency works (after verbal permission from the General Director)",
+     "from": "Cost Engineer",
+     "to": "General Director",
+     "term": "2 business days",
+     "form": "ДК",
+     "sanction": "Without a ДК, emergency works are not paid"
+    },
+    {
+     "num": "28",
      "what": "Technical Supervision Directive / remark",
      "from": "Technical Supervision",
      "to": "Site Manager, PM; register - PTD",
@@ -213,7 +276,7 @@
      "sanction": "-"
     },
     {
-     "num": "22",
+     "num": "29",
      "what": "Remark resolution status",
      "from": "Site Manager",
      "to": "Technical Supervision, PM",
@@ -222,7 +285,7 @@
      "sanction": "Escalation; repeat violation - memo (Г9)"
     },
     {
-     "num": "23",
+     "num": "30",
      "what": "Machinery relocation certificate",
      "from": "Mechanic",
      "to": "PTD",
@@ -231,7 +294,7 @@
      "sanction": "Logistics and relocation time are not written off"
     },
     {
-     "num": "24",
+     "num": "31",
      "what": "Memo (violation escalation)",
      "from": "Initiator",
      "to": "Manager up the chain",
@@ -240,7 +303,7 @@
      "sanction": "-"
     },
     {
-     "num": "25",
+     "num": "32",
      "what": "Meeting minutes: decisions, assignments, deadlines",
      "from": "Meeting Secretary",
      "to": "Participants; decisions register",

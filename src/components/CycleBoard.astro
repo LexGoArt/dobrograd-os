@@ -1,6 +1,6 @@
 ---
 // Інтерактивний місячний цикл.
-// Десктоп: 5 етапів у рядок + панель деталей обраного етапу; поточний етап виділяє скрипт.
+// Десктоп: 7 етапів у рядок + панель деталей обраного етапу; поточний етап виділяє скрипт.
 // Мобільний: вертикальний таймлайн, деталі - акордеонами. Без горизонтальної прокрутки.
 import Icon from './Icon.astro';
 import { t } from '../lib/data.js';
@@ -9,14 +9,12 @@ const base = import.meta.env.BASE_URL;
 const D = (slug) => `${base}${lang}/docs/${slug}/`;
 const STEPS = t(lang, 'cycle.steps');
 const DETAILS = t(lang, 'cycleDetails');
-// день місяця, до якого діє етап (для підсвітки поточного): 25, 28, 5, 10, оплата - решта
-const DUE = [25, 28, 5, 10, null];
-const rows = STEPS.map((s, i) => ({ ...s, ...DETAILS[i], due: DUE[i], i }));
+const rows = STEPS.map((s, i) => ({ ...s, ...DETAILS[i], i }));
 ---
 <div id="cycle-board">
   <!-- Десктоп: етапи + панель -->
   <div class="hidden lg:block">
-    <div class="grid grid-cols-5 gap-2" role="tablist" aria-label={t(lang, 'home.cycleTitle')}>
+    <div class="grid grid-cols-7 gap-2" role="tablist" aria-label={t(lang, 'home.cycleTitle')}>
       {rows.map((s) => (
         <button type="button" role="tab" data-stage={s.i} aria-selected={s.i === 0 ? 'true' : 'false'}
           class="cycle-tab group min-h-[76px] rounded-2xl border border-(--color-line) bg-white p-3 text-left transition-all hover:border-(--color-accent)">
@@ -114,13 +112,15 @@ const rows = STEPS.map((s, i) => ({ ...s, ...DETAILS[i], due: DUE[i], i }));
   }
   tabs.forEach((tb) => tb.addEventListener('click', () => select(Number(tb.dataset.stage))));
 
-  // Поточний/найближчий етап за сьогоднішньою датою: до 5 -> етап 3, до 10 -> 4, до 25 -> 1, до 28 -> 2, інакше -> 3 (наступний місяць)
+  // Поточний/найближчий етап за датою (наказ Е10): до 3 -> документи, до 5 -> УА, до 10 -> довідка,
+  // до 22 -> обʼєми, до 25 -> план, решта місяця -> бюджет до 30/31
   const day = new Date().getDate();
-  let current = 0;
-  if (day <= 5) current = 2;
-  else if (day <= 10) current = 3;
-  else if (day <= 25) current = 0;
-  else if (day <= 28) current = 1;
+  let current;
+  if (day <= 3) current = 3;
+  else if (day <= 5) current = 4;
+  else if (day <= 10) current = 5;
+  else if (day <= 22) current = 0;
+  else if (day <= 25) current = 1;
   else current = 2;
   select(current);
   board.querySelectorAll(`[data-stage="${current}"] .cycle-now, [data-stage-m="${current}"] .cycle-now`)

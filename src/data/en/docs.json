@@ -46,46 +46,46 @@
       "rows": [
        [
         "1",
-        "Daily Headcount: number of workers on site (by crew)",
+        "Headcount: how many people reported to the site (by crew)",
         "Site Manager",
-        "Telegram chat with the Head of Client's Service",
+        "Telegram chat with Head of CS",
         "by 8:30",
         "chat",
-        "A day without a report = a day without confirmed attendance; the day's volumes are accepted only after an explanation"
+        "A day without a report = a day without confirmed attendance; the day's volumes are counted only after an explanation"
        ],
        [
         "2",
-        "Photos of 3-5 key site zones",
-        "Site Manager / Site Foreman",
-        "Telegram chat with the Head of CS",
+        "Photos of 3-5 key zones of the site",
+        "Site Manager / Foreman",
+        "Telegram chat with Head of CS",
         "during the day",
         "chat",
-        "The day's work is not confirmed until photo-documented"
+        "The day's works are unconfirmed without photos until photo documentation is provided"
        ],
        [
         "3",
-        "Daily summary: progress, issues, needs",
+        "Summary: progress, problems, needs",
         "Site Manager",
-        "Telegram chat with the Head of CS",
+        "Telegram chat with Head of CS",
         "by 18:00",
         "chat",
-        "An issue not stated in the summary is not accepted as a reason for delay"
+        "A problem not stated in the summary is not accepted as a reason for a schedule slip"
        ],
        [
         "4",
-        "Works execution log",
-        "Site Foreman",
-        "at the site; Technical Supervision and PTD - upon request",
+        "Works execution logbook",
+        "Foreman",
+        "on site; Technical Supervision and PTD - upon request",
         "daily",
-        "log",
-        "Work without a log entry is not confirmed by acceptance certificates"
+        "logbook",
+        "Works without a logbook entry are not confirmed by acceptance certificates"
        ],
        [
         "5",
-        "Machinery Timesheet - separate for each unit",
+        "Machinery timesheet - separately for each unit",
         "Driver / Mechanic",
-        "at the site",
-        "every shift",
+        "on site",
+        "each shift",
         "В5",
         "Engine hours and fuel are not written off without a timesheet; unexplained downtime is charged to the mechanic"
        ]
@@ -97,7 +97,7 @@
      },
      {
       "t": "h",
-      "text": "WEEKLY (FRIDAY)"
+      "text": "WEEKLY (TUESDAY, WEDNESDAY, FRIDAY)"
      },
      {
       "t": "table",
@@ -113,25 +113,52 @@
       "rows": [
        [
         "6",
-        "Schedule plan-fact: on schedule - mark \"On track\"; if behind - written explanation of causes and a catch-up plan (free form)",
-        "Site Manager",
-        "Project Manager (PM)",
-        "by 17:00",
-        "Б2 + explanation",
-        "A week without a status - the week's work is not accepted for closing; the matter is raised at a meeting with mandatory personal attendance"
+        "Material requests - only within the approved plan",
+        "Foreman",
+        "Procurement Dept",
+        "Tuesday by 13:00",
+        "В1",
+        "A request above the plan is not executed - only via a plan adjustment"
        ],
        [
         "7",
+        "Work orders for checking the composition and volumes of works",
+        "Site Manager / Foreman",
+        "Cost Engineer",
+        "Tuesday, by the end of the working day",
+        "НР",
+        "Work orders not checked by the Cost Engineer are not included in the register"
+       ],
+       [
+        "8",
+        "Checked work orders + expense request (general payment register)",
+        "Site Manager / Foreman",
+        "Finance Department",
+        "Wednesday by 16:00",
+        "НР, ЗВ",
+        "Not submitted by 16:00 - payment moves to the following week"
+       ],
+       [
+        "9",
+        "Schedule plan-vs-actual: on schedule - mark \"On track\"; behind schedule - written explanation of causes and a catch-up plan (free form)",
+        "Site Manager",
+        "Project Manager",
+        "by 17:00",
+        "Б2 + explanation",
+        "A week without a status update - the week's works are not accepted for closeout; the matter is escalated to a meeting requiring personal attendance"
+       ],
+       [
+        "10",
         "Weekly photo report: every work item of the week photographed with date and zone reference",
         "Site Manager",
         "Head of CS, PM",
         "by 17:00",
         "Е5, Д4",
-        "Work without a photo report is not accepted for closing"
+        "Works without a photo report are not accepted for closeout"
        ],
        [
-        "8",
-        "Weekly machinery timesheets, signed by the Site Manager",
+        "11",
+        "Weekly machinery timesheets signed by the Site Manager",
         "Site Manager",
         "PTD",
         "by 18:00",
@@ -139,28 +166,28 @@
         "Machinery time and fuel are not written off until timesheets are submitted"
        ],
        [
-        "9",
+        "12",
         "Delivery notes + certificates for the week's materials",
         "Site Manager",
         "PTD",
         "by 18:00",
         "originals",
-        "Materials without documents are not credited to work under acceptance certificates; Concealed Works Acceptance Certificates (CWAC) are not closed"
+        "Materials without documents are not applied to works under acceptance certificates; Concealed Works Acceptance Certificates are not closed"
        ],
        [
-        "10",
-        "Schedule performance report for the portfolio",
-        "Project Manager (PM)",
-        "Head of Client's Service",
+        "13",
+        "Report on schedule execution across the portfolio",
+        "Project Manager",
+        "Head of CS",
         "by 18:00",
         "summary",
         "Escalation under the \"Overdue Escalation\" section"
        ],
        [
-        "11",
+        "14",
         "Risk register update",
-        "Project Manager (PM)",
-        "Head of Client's Service",
+        "Project Manager",
+        "Head of CS",
         "weekly",
         "register",
         "A risk not in the register is not accepted as justification for a failure"
@@ -169,11 +196,11 @@
      },
      {
       "t": "p",
-      "text": "A week on schedule = only the \"On track\" mark. Explanations are written only in case of delay."
+      "text": "A week on schedule = only the \"On track\" mark. Explanations are written only when behind schedule."
      },
      {
       "t": "h",
-      "text": "MONTHLY (CLOSING CYCLE)"
+      "text": "MONTHLY (CLOSEOUT CYCLE)"
      },
      {
       "t": "table",
@@ -188,68 +215,95 @@
       ],
       "rows": [
        [
-        "12",
-        "Work plan for the next month + schedule + material needs with deadlines",
-        "Site Manager",
-        "PTD",
-        "by the 25th",
-        "Б1, Б2, В1",
-        "No plan - the month is not funded, materials are not ordered"
-       ],
-       [
-        "13",
-        "Plan review: cross-check against the project, cost estimate, and cumulative register; ordering materials",
-        "PTD",
-        "Procurement Dept",
-        "by the 28th",
-        "-",
-        "Supply failure - PTD's responsibility"
-       ],
-       [
-        "14",
-        "Reporting package: certificate (2 signatures) + timesheets + as-built documentation + delivery notes and certificates",
-        "Site Manager",
-        "PTD",
-        "by the 5th",
-        "Б3 + В5",
-        "If one document or signature is missing - the package is not accepted, payment is not considered"
-       ],
-       [
         "15",
-        "Technical Verification Note: cross-check of works, materials, and machinery against the plan and norms",
-        "PTD",
-        "Head of Client's Service",
-        "by the 10th",
-        "note",
-        "Without a Technical Verification Note, the month's payment is not confirmed"
+        "Volumes and schedule for the next month",
+        "Site Manager",
+        "Cost Engineer",
+        "by the 22nd",
+        "БА, Б2",
+        "Volumes and schedule not submitted by the 22nd - the month is not financed"
        ],
        [
         "16",
-        "Budget variance report: line item / plan / actual / reason",
+        "Work plan with cost, cost item codes and facility codes; approved by the Executive Director (or the person acting in that role)",
         "Cost Engineer",
-        "Head of Client's Service",
-        "by the 10th",
-        "register",
-        "A variance without explanation - payments under the line item are blocked"
+        "Finance Department",
+        "by the 25th",
+        "Б1, Б2",
+        "No approved plan - the month is not financed, materials are not ordered"
        ],
        [
         "17",
-        "Cumulative Works Register update",
+        "Overall budget (financial plan) for the next month; approved by the General Director",
+        "Finance Department",
+        "General Director; Site Managers - for information (limits)",
+        "by the 30th/31st",
+        "ФП",
+        "An expense outside the financial plan is not paid"
+       ],
+       [
+        "18",
+        "Last work orders for the month, machinery timesheet for the month allocated by facility, fuel report with receipts",
+        "Site Manager",
+        "Cost Engineer",
+        "by the 2nd",
+        "НР, В5, ПВ",
+        "Work orders, machinery and fuel without documents are not closed in the month"
+       ],
+       [
+        "19",
+        "Reporting package: delivery notes, subcontractor and service certificates, other expenses, as-built documentation",
+        "Site Manager",
+        "Cost Engineer (copy - PTD)",
+        "by the 3rd",
+        "Б3",
+        "If one document or signature is missing, the package is not accepted and payment is not considered"
+       ],
+       [
+        "20",
+        "Management act for the past month with a plan/actual block",
+        "Cost Engineer",
+        "General Director, Finance Department",
+        "by the 5th",
+        "УА",
+        "Without the УА, the plan/actual reconciliation and payment for the month are not confirmed"
+       ],
+       [
+        "21",
+        "Technical Verification Note: reconciliation of works, materials, and machinery against the plan and norms",
+        "PTD",
+        "Head of CS",
+        "by the 10th",
+        "note",
+        "Without the Technical Verification Note, the month's payment is not confirmed"
+       ],
+       [
+        "22",
+        "Plan/actual reconciliation by cost item and facility codes (based on the УА and ФП)",
+        "Cost Control Specialist",
+        "General Director",
+        "by the 10th",
+        "register",
+        "An unexplained variance blocks payments under that line item"
+       ],
+       [
+        "23",
+        "Cumulative Works Register update (data source - the УА for the past month)",
         "PTD",
         "-",
         "by the 10th",
         "Г5",
-        "Protection against duplicate closings - PTD's responsibility"
+        "Protection against double closeouts is the responsibility of PTD"
        ]
       ]
      },
      {
       "t": "p",
-      "text": "Payment chain: package (by the 5th) → PTD review (by the 10th) → Technical Verification Note → approval by the Head of CS → payment within the Policy's limits."
+      "text": "Payment chain: documents (by the 2nd-3rd) → УА (by the 5th) → Technical Verification Note and plan/actual reconciliation (by the 10th) → approval by Head of CS → payment within the financial plan. Work orders - weekly: Tuesday to the Cost Engineer, Wednesday to the Finance Department."
      },
      {
       "t": "h",
-      "text": "EVENT-BASED (AS-NEEDED)"
+      "text": "AS EVENTS OCCUR"
      },
      {
       "t": "table",
@@ -264,34 +318,43 @@
       ],
       "rows": [
        [
-        "18",
-        "Laboratory testing report (concrete at 3/7/28 days, soil, mortar)",
+        "24",
+        "Laboratory test report (concrete at 3/7/28 days, soil, mortar)",
         "Lab Technician",
         "Technical Supervision, Head of CS; copy - PTD",
         "1 business day",
         "Г7",
-        "Concealed Works Acceptance Certificates (CWAC) and structure acceptance are not closed without the report"
+        "Concealed Works Acceptance Certificates and structure acceptance are not closed without the report"
        ],
        [
-        "19",
+        "25",
         "Concealed Works Acceptance Certificate + photos + original certificates",
         "Site Manager → Technical Supervision",
         "PTD",
-        "before closing the works",
+        "before the works are closed out",
         "Г2",
-        "Works closed without authorization; possible reopening at the contractor's expense"
+        "Works closed without authorization; may be reopened at the contractor's expense"
        ],
        [
-        "20",
-        "Change Request (unforeseen works, change of budget / deadline / project)",
+        "26",
+        "Change Request (unforeseen works, change in budget / timeline / project) + additional estimate ДК within 3 business days, approval by the General Director",
         "Initiator",
-        "Head of Client's Service",
-        "before work starts",
-        "Г1",
-        "Work without a change request - unauthorized, not paid"
+        "Head of CS",
+        "before works begin",
+        "Г1, ДК",
+        "Works without an approved ДК are unauthorized and not paid"
        ],
        [
-        "21",
+        "27",
+        "Additional estimate for emergency works (after verbal permission from the General Director)",
+        "Cost Engineer",
+        "General Director",
+        "2 business days",
+        "ДК",
+        "Without a ДК, emergency works are not paid"
+       ],
+       [
+        "28",
         "Technical Supervision Directive / remark",
         "Technical Supervision",
         "Site Manager, PM; register - PTD",
@@ -300,16 +363,16 @@
         "-"
        ],
        [
-        "22",
-        "Status of remedying the remark",
+        "29",
+        "Remark resolution status",
         "Site Manager",
         "Technical Supervision, PM",
-        "deadline per the Directive",
+        "per the deadline stated in the Directive",
         "mark",
-        "Escalation; repeat violation - internal memo (Г9)"
+        "Escalation; repeat violation - memo (Г9)"
        ],
        [
-        "23",
+        "30",
         "Machinery relocation certificate",
         "Mechanic",
         "PTD",
@@ -318,8 +381,8 @@
         "Logistics and relocation time are not written off"
        ],
        [
-        "24",
-        "Internal memo (violation escalation)",
+        "31",
+        "Memo (violation escalation)",
         "Initiator",
         "Manager up the chain",
         "as it occurs",
@@ -327,10 +390,10 @@
         "-"
        ],
        [
-        "25",
+        "32",
         "Meeting minutes: decisions, assignments, deadlines",
         "Meeting Secretary",
-        "Participants; decision register",
+        "Participants; decisions register",
         "1 business day",
         "minutes",
         "Decisions without minutes are considered not adopted"
@@ -361,28 +424,29 @@
    "Е3",
    "Е5"
   ],
-  "updated": null
+  "updated": "07.08.2026"
  },
  {
   "index": "Б1",
   "slug": "b1",
   "name": "Monthly Work Plan",
-  "purpose": "Form + instructions + example; submission by the 25th",
+  "purpose": "Plan with cost, materials, machinery, subcontracting, cost item codes and facility codes; submission by the 25th",
   "group": "Б",
   "groupName": "Monthly Cycle",
   "status": "ready",
   "devOwner": null,
   "drive": "https://docs.google.com/spreadsheets/d/1BqHMu1SLLR8uvjpplNh43OtYMjzkiPDHlJAYN53XwkA/edit",
-  "from": "Site Manager",
-  "to": "PTD",
+  "from": "Cost Engineer",
+  "to": "Finance Department",
   "term": "by the 25th monthly",
   "rhythm": [
    "щомісяця"
   ],
-  "sanction": "No plan - the next month is not financed and materials are not ordered.",
+  "sanction": "No approved plan - the next month is not financed and materials are not ordered.",
   "sections": [],
   "related": [],
-  "updated": null
+  "updated": "03.08.2026",
+  "note": "Contents: works, materials (quantity, cost), machinery, subcontracting; cost item code and facility code. Prepared by the Cost Engineer based on the БА volumes and the Б2 schedule from the site. Approved by the Executive Director (or the person acting in that role)."
  },
  {
   "index": "Б2",
@@ -395,8 +459,8 @@
   "devOwner": null,
   "drive": "https://docs.google.com/spreadsheets/d/1Mdr2S6kWn4ch6DRMl0EEcv1fsKIHP2oyNXRqAJf2Qzg/edit",
   "from": "Site Manager",
-  "to": "PTD (reviews), Head of Client's Service (approves)",
-  "term": "by the 25th; plan-fact status - every Friday by 17:00",
+  "to": "Cost Engineer (by the 22nd); the Cost Engineer - to the Finance Department together with Б1 (by the 25th)",
+  "term": "by the 22nd; plan-fact status - every Friday by 17:00",
   "rhythm": [
    "щомісяця",
    "щотижня"
@@ -412,7 +476,7 @@
      },
      {
       "t": "p",
-      "text": "Monthly grid for 31 days, A4 print (landscape). Submitted to PTD by the 25th together with the work plan (Б1). Yellow cells are filled in by the Site Manager."
+      "text": "Monthly grid for 31 days, A4 print (landscape). Submitted to the Cost Engineer by the 22nd together with the work volumes (БА); the Cost Engineer forwards the schedule to the Finance Department together with the Б1 plan by the 25th. Yellow cells are filled in by the Site Manager."
      },
      {
       "t": "h",
@@ -421,7 +485,7 @@
      {
       "t": "ol",
       "items": [
-       "Prepared by the Site Manager together with the Б1 plan, submitted to PTD by the 25th - for the next month.",
+       "Prepared by the Site Manager together with the БА volumes, submitted to the Cost Engineer by the 22nd - for the next month. A schedule change of more than 1 week - written notice.",
        "Reviewed by PTD, approved by the Head of Client's Service. Without an approved schedule, the month's works are not financed."
       ]
      },
@@ -889,21 +953,22 @@
    "Б1",
    "Г1"
   ],
-  "updated": null
+  "updated": "03.08.2026",
+  "note": "A schedule change of more than 1 week - only with written notice."
  },
  {
   "index": "Б3",
   "slug": "b3",
   "name": "Monthly Reporting Package",
-  "purpose": "Package contents + certificate of completed works; submission by the 5th together with В5, delivery notes and certificates",
+  "purpose": "Delivery notes, subcontractor and service certificates, other expenses, material write-offs, as-built documentation; submission by the 3rd",
   "group": "Б",
   "groupName": "Monthly Cycle",
   "status": "ready",
   "devOwner": null,
   "drive": "https://docs.google.com/spreadsheets/d/1J5yTIhO9cYom3OzQWsGd_npZX1rs98Li2KrbZYJzrDQ/edit",
   "from": "Site Manager",
-  "to": "PTD",
-  "term": "by the 5th of the following month",
+  "to": "Cost Engineer (copy - PTD)",
+  "term": "by the 3rd of the following month",
   "rhythm": [
    "щомісяця"
   ],
@@ -918,7 +983,7 @@
      },
      {
       "t": "p",
-      "text": "Everything the site uses to prove the work performed. Submitted to PTD by the 5th of the following month. This is the basis for payment. Yellow cells are filled in by the Site Manager."
+      "text": "Everything the site uses to prove the work performed. Submitted to the Cost Engineer (copy - PTD) by the 3rd of the following month. This is the basis for the management act and payment. Yellow cells are filled in by the Site Manager."
      },
      {
       "t": "h",
@@ -955,7 +1020,7 @@
      {
       "t": "ol",
       "items": [
-       "By the 10th, PTD reconciles the package against the cumulative works register, the cost estimate and the plan; prepares a technical verification note for the Head of Client's Service.",
+       "By the 5th, the Cost Engineer prepares the management act (УА); by the 10th, PTD reconciles the package against the cumulative works register and prepares a technical verification note for the Head of Client's Service.",
        "After the technical verification note, the Head of CS approves the certificates and the finance department processes payment."
       ]
      },
@@ -1200,7 +1265,152 @@
    "Д4",
    "Е5"
   ],
-  "updated": null
+  "updated": "02.08.2026",
+  "note": "Package contents extended: subcontractor and service certificates, other expenses (small purchases, accountable funds), material write-offs."
+ },
+ {
+  "index": "БА",
+  "slug": "ba",
+  "name": "Monthly Work Volumes",
+  "purpose": "List of works and volumes without cost; works outside the cost estimate are marked separately",
+  "group": "Б",
+  "groupName": "Monthly Cycle",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Site Manager / Site Foreman",
+  "to": "Cost Engineer",
+  "term": "by the 22nd monthly",
+  "rhythm": [
+   "щомісяця"
+  ],
+  "sanction": "Volumes not submitted by the 22nd - the month is not financed.",
+  "sections": [],
+  "related": [
+   "Б1",
+   "Б2"
+  ]
+ },
+ {
+  "index": "ФП",
+  "slug": "fp",
+  "name": "Overall Budget (Financial Plan)",
+  "purpose": "Facility → code → amount, weekly breakdown, reserve for additional works; approved by the General Director",
+  "group": "Б",
+  "groupName": "Monthly Cycle",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Finance Department",
+  "to": "General Director; sites - limits for information",
+  "term": "by the 30th/31st monthly",
+  "rhythm": [
+   "щомісяця"
+  ],
+  "sanction": "An expense not provided for in the financial plan is not paid (unplanned ones - by a separate decision of the General Director).",
+  "sections": [],
+  "related": [
+   "Б1",
+   "УА"
+  ]
+ },
+ {
+  "index": "НР",
+  "slug": "nr",
+  "name": "Work Order (Weekly)",
+  "purpose": "Composition and volumes of works for the week; checked by the Cost Engineer, then - to the Finance Department together with the ЗВ",
+  "group": "Б",
+  "groupName": "Monthly Cycle",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Site Manager / Site Foreman",
+  "to": "Cost Engineer (check), then the Finance Department",
+  "term": "Tuesday by the end of the day - to the Cost Engineer; Wednesday by 16:00 - to the Finance Department; the last one for the month - by the 2nd",
+  "rhythm": [
+   "щотижня"
+  ],
+  "sanction": "Work orders not checked by the Cost Engineer are not included in the register.",
+  "sections": [],
+  "related": [
+   "ЗВ",
+   "ФП"
+  ]
+ },
+ {
+  "index": "ЗВ",
+  "slug": "zv",
+  "name": "Expense Request",
+  "purpose": "Submitted together with the checked work orders for the general payment register",
+  "group": "Б",
+  "groupName": "Monthly Cycle",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Site Manager / Site Foreman",
+  "to": "Finance Department",
+  "term": "every Wednesday by 16:00",
+  "rhythm": [
+   "щотижня"
+  ],
+  "sanction": "Not submitted by 16:00 - payment moves to the following week.",
+  "sections": [],
+  "related": [
+   "НР",
+   "ФП"
+  ]
+ },
+ {
+  "index": "ПВ",
+  "slug": "pv",
+  "name": "Fuel Report",
+  "purpose": "Fuel report with receipts, allocated by facility",
+  "group": "Б",
+  "groupName": "Monthly Cycle",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Drivers → Site Manager",
+  "to": "Cost Engineer",
+  "term": "by the 2nd monthly",
+  "rhythm": [
+   "щомісяця"
+  ],
+  "sanction": "Fuel without a report and receipts is not written off.",
+  "sections": [],
+  "related": [
+   "В5"
+  ]
+ },
+ {
+  "index": "УА",
+  "slug": "ua",
+  "name": "Management Act",
+  "purpose": "Act for the past month with a plan/actual block: plan, actual, variance, reason; cost item and facility codes",
+  "group": "Б",
+  "groupName": "Monthly Cycle",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Cost Engineer",
+  "to": "General Director, Finance Department",
+  "term": "by the 5th monthly",
+  "rhythm": [
+   "щомісяця"
+  ],
+  "sanction": "Without the УА, the plan/actual reconciliation and payment for the month are not confirmed.",
+  "sections": [],
+  "related": [
+   "Б3",
+   "ФП",
+   "Г5"
+  ]
  },
  {
   "index": "В1",
@@ -1213,8 +1423,8 @@
   "devOwner": null,
   "drive": "https://docs.google.com/spreadsheets/d/1b2LjAsCA2rJ8_-8H9XxGQeBj9vVH3T65OgvsRj3pJqo/edit",
   "from": "Site Foreman / Site Manager",
-  "to": "PTD → Procurement Dept",
-  "term": "consolidated need - by the 25th; current requests - per delivery lead time",
+  "to": "Procurement Dept",
+  "term": "current - every Tuesday by 13:00, only within the approved plan; consolidated need - as part of Б1",
   "rhythm": [
    "щомісяця",
    "за фактом"
@@ -1239,7 +1449,7 @@
      {
       "t": "ol",
       "items": [
-       "The request is submitted by the site foreman or site manager. The consolidated monthly need is submitted together with plan Б1 - by the 25th.",
+       "The request is submitted by the site foreman or site manager every Tuesday by 13:00 - only within the approved plan Б1. The consolidated monthly need is part of plan Б1 (prepared by the Cost Engineer).",
        "Current requests during the month are submitted no later than the material's delivery lead time (see example) before the need date.",
        "Route: requester → PTD (cross-check against plan and cost estimate) → Procurement Dept. Response on delivery lead time - 2 business days."
       ]
@@ -1421,7 +1631,8 @@
    "Г1",
    "Е9"
   ],
-  "updated": null
+  "updated": "02.08.2026",
+  "note": "The consolidated monthly need is prepared by the Cost Engineer as part of the Б1 plan. Exceeding the plan - only via a plan adjustment."
  },
  {
   "index": "В2",
@@ -1600,7 +1811,7 @@
    "В4",
    "В5"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "В3",
@@ -1792,7 +2003,7 @@
    "В4",
    "В7"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "В4",
@@ -1950,7 +2161,7 @@
   "related": [
    "В5"
   ],
-  "updated": null
+  "updated": "02.08.2026"
  },
  {
   "index": "В5",
@@ -1964,7 +2175,7 @@
   "drive": "https://docs.google.com/spreadsheets/d/1Jpz8iQr2nECqIsVLxaxQMahFHKxXx7KVfdVwyisC6C0/edit",
   "from": "Driver / mechanic (signed by site manager)",
   "to": "PTD",
-  "term": "filled in every shift; submitted to PTD every Friday by 18:00",
+  "term": "filled in every shift; to PTD every Friday by 18:00; monthly closing - by the 2nd to the Cost Engineer",
   "rhythm": [
    "щодня",
    "щотижня"
@@ -2228,7 +2439,8 @@
   "related": [
    "В4"
   ],
-  "updated": null
+  "updated": "02.08.2026",
+  "note": "Monthly closing: by the 2nd, the timesheet for the month with engine hours allocated by facility - to the Cost Engineer."
  },
  {
   "index": "В6",
@@ -2364,7 +2576,7 @@
    }
   ],
   "related": [],
-  "updated": null
+  "updated": "02.08.2026"
  },
  {
   "index": "В7",
@@ -2613,7 +2825,7 @@
    }
   ],
   "related": [],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Г1",
@@ -2627,7 +2839,7 @@
   "drive": "https://docs.google.com/spreadsheets/d/1j75zqmDHCL_9qc7xr_mO0_Tk9VQHQtvOANckCrGzcsQ/edit",
   "from": "Any participant (initiator)",
   "to": "PTD → PM → Head of CS; outside the cost estimate - CEO",
-  "term": "BEFORE work starts; response - 5 business days",
+  "term": "before work starts; together with the additional estimate ДК (3 business days)",
   "rhythm": [
    "за фактом"
   ],
@@ -2866,7 +3078,33 @@
    "Б2",
    "Г8"
   ],
-  "updated": null
+  "updated": "02.08.2026",
+  "note": "An additional estimate (ДК) must be attached to Г1 - 3 business days. Work may start only after the ДК is approved by the General Director."
+ },
+ {
+  "index": "ДК",
+  "slug": "dk",
+  "name": "Additional Estimate",
+  "purpose": "Additional estimate + estimates register (number, date, amount, status, approved by); approved by the General Director",
+  "group": "Г",
+  "groupName": "Quality, Changes, Records",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Cost Engineer",
+  "to": "General Director",
+  "term": "3 business days from the request; emergency works - 2 business days",
+  "rhythm": [
+   "за фактом"
+  ],
+  "sanction": "Works without an approved ДК are not included in work orders, certificates or payment.",
+  "sections": [],
+  "related": [
+   "Г1",
+   "Б1",
+   "Б2"
+  ]
  },
  {
   "index": "Г2",
@@ -3013,7 +3251,7 @@
   "related": [
    "Г9"
   ],
-  "updated": null
+  "updated": "02.08.2026"
  },
  {
   "index": "Г4",
@@ -3246,7 +3484,7 @@
   "related": [
    "Г8"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Г5",
@@ -3267,7 +3505,8 @@
   "sanction": "A missed overrun is PTD's responsibility.",
   "sections": [],
   "related": [],
-  "updated": null
+  "updated": null,
+  "note": "Update deadline - by the 10th; data source - the management act (УА) for the past month."
  },
  {
   "index": "Г6",
@@ -3513,7 +3752,7 @@
    "Г1",
    "Г8"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Г8",
@@ -3712,7 +3951,7 @@
    "Г3",
    "Г7"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Г9",
@@ -3892,7 +4131,7 @@
   "related": [
    "Г8"
   ],
-  "updated": null
+  "updated": "02.08.2026"
  },
  {
   "index": "Д1",
@@ -4076,7 +4315,7 @@
    }
   ],
   "related": [],
-  "updated": null
+  "updated": "02.08.2026"
  },
  {
   "index": "Д2",
@@ -4309,21 +4548,21 @@
    "В7",
    "Д1"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Д3",
   "slug": "d3",
   "name": "Month-End Closing Checklist",
-  "purpose": "Everything that must be submitted by the 5th",
+  "purpose": "Everything that must be submitted by the 22nd, by the 2nd-3rd and by the 5th",
   "group": "Д",
   "groupName": "Checklists",
   "status": "ready",
   "devOwner": null,
   "drive": "https://docs.google.com/spreadsheets/d/1NOAyGhS-fFc0CZ1f_rUNznocL28fBdkk1BbG_XWyqas/edit",
   "from": "Site Manager",
-  "to": "-",
-  "term": "by the 25th (plan) and by the 5th (package)",
+  "to": "Cost Engineer",
+  "term": "by the 22nd (volumes and schedule), by the 2nd-3rd (documents), by the 5th (УА)",
   "rhythm": [
    "щомісяця"
   ],
@@ -4352,7 +4591,7 @@
      },
      {
       "t": "h",
-      "text": "BY THE 25TH - NEXT MONTH'S PLAN"
+      "text": "BY THE 22ND - NEXT MONTH'S VOLUMES AND SCHEDULE"
      },
      {
       "t": "table",
@@ -4367,29 +4606,22 @@
        [
         "1",
         "☐",
-        "Next month's work plan submitted to PTD",
-        "by the 25th",
-        "Б1 → PTD"
+        "Work volumes for the next month submitted to the Cost Engineer (works outside the cost estimate - separately)",
+        "by the 22nd",
+        "БА → Cost Engineer"
        ],
        [
         "2",
         "☐",
-        "Works Schedule submitted together with the plan",
-        "by the 25th",
-        "Б2 → PTD"
-       ],
-       [
-        "3",
-        "☐",
-        "Consolidated material requirements with delivery deadlines submitted",
-        "by the 25th",
-        "В1 → PTD"
+        "Works Schedule submitted together with the volumes",
+        "by the 22nd",
+        "Б2 → Cost Engineer"
        ]
       ]
      },
      {
       "t": "h",
-      "text": "WEEKLY LOOSE ENDS OF THE MONTH CLOSED"
+      "text": "ALL WEEKLY LOOSE ENDS CLOSED"
      },
      {
       "t": "table",
@@ -4401,6 +4633,13 @@
        "Form / to whom"
       ],
       "rows": [
+       [
+        "3",
+        "☐",
+        "Work orders for every Tuesday of the month checked by the Cost Engineer and submitted to the Finance Department on Wednesdays",
+        "every Tuesday / every Wednesday",
+        "НР, ЗВ"
+       ],
        [
         "4",
         "☐",
@@ -4418,7 +4657,7 @@
        [
         "6",
         "☐",
-        "Machinery timesheets submitted to PTD for every week, signed",
+        "Machinery Timesheets submitted to PTD for every week, signed",
         "every Friday",
         "В5 → PTD"
        ],
@@ -4439,14 +4678,14 @@
        [
         "9",
         "☐",
-        "Technical supervision remarks resolved or have an agreed deadline",
-        "per directives",
+        "Technical Supervision remarks resolved or have an agreed deadline",
+        "per supervision directives",
         "Г3"
        ],
        [
         "10",
         "☐",
-        "All unforeseen works processed via a Change Request",
+        "All unforeseen works processed through a Change Request",
         "before works start",
         "Г1"
        ]
@@ -4454,7 +4693,7 @@
      },
      {
       "t": "h",
-      "text": "BY THE 5TH - REPORTING PACKAGE FOR THE PREVIOUS MONTH"
+      "text": "BY THE 2ND-3RD - DOCUMENTS FOR THE PAST MONTH"
      },
      {
       "t": "table",
@@ -4469,43 +4708,73 @@
        [
         "11",
         "☐",
-        "Certificate of Completed Works filled in, item names - per the cost estimate",
-        "by the 5th",
-        "Б3, «Act» sheet"
+        "Last work orders for the month submitted to the Cost Engineer",
+        "by the 2nd",
+        "НР → Cost Engineer"
        ],
        [
         "12",
         "☐",
-        "Act signed by the Site Manager",
-        "by the 5th",
-        "Б3"
+        "Machinery timesheet for the month with engine hours allocated by facility submitted",
+        "by the 2nd",
+        "В5 → Cost Engineer"
        ],
        [
         "13",
         "☐",
-        "Act signed by Technical Supervision",
-        "by the 5th",
-        "Б3"
+        "Fuel report with receipts, allocated by facility, submitted",
+        "by the 2nd",
+        "ПВ → Cost Engineer"
        ],
        [
         "14",
         "☐",
-        "Б3 package checklist fully completed (all 10 checkboxes)",
-        "by the 5th",
-        "Б3, «Checklist»"
+        "Reporting package: delivery notes, subcontractor and service certificates, other expenses, as-built documentation",
+        "by the 3rd",
+        "Б3 → Cost Engineer"
        ],
        [
         "15",
         "☐",
-        "Package submitted to PTD",
+        "Certificate signed by the Site Manager and Technical Supervision",
+        "by the 3rd",
+        "Б3"
+       ],
+       [
+        "16",
+        "☐",
+        "Б3 package checklist fully completed",
+        "by the 3rd",
+        "Б3, 'Checklist'"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "BY THE 5TH - MANAGEMENT ACT"
+     },
+     {
+      "t": "table",
+      "header": [
+       "No.",
+       "☐",
+       "What must be done",
+       "Deadline",
+       "Form / to whom"
+      ],
+      "rows": [
+       [
+        "17",
+        "☐",
+        "The Cost Engineer has prepared the management act (УА) with a plan/actual block; site data is available to explain variances",
         "by the 5th",
-        "Б3 → PTD"
+        "УА → General Director"
        ]
       ]
      },
      {
       "t": "p",
-      "text": "All boxes checked - the month is closed: next PTD (by the 10th) → Technical Verification Note → Head of CS approval → payment. No checkmark - payment for the month is at risk."
+      "text": "All boxes checked - the month is closed: next the УА (by the 5th) → Technical Verification Note and plan/actual reconciliation (by the 10th) → Head of CS approval → payment within the financial plan. No checkmark - payment for the month is at risk."
      },
      {
       "t": "p",
@@ -4526,7 +4795,7 @@
    "Е3",
    "Е5"
   ],
-  "updated": null
+  "updated": "02.08.2026"
  },
  {
   "index": "Д4",
@@ -4740,7 +5009,7 @@
    "Г2",
    "Е5"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Д5",
@@ -4827,11 +5096,11 @@
       "rows": [
        [
         "Monthly plan",
-        "The Site's package for the next month: work plan (Б1) + schedule (Б2) + material needs (В1). Submitted by the 25th."
+        "Package for the next month: work volumes (БА) + schedule (Б2) from the Site by the 22nd; the work plan with cost and codes (Б1) is prepared by the Cost Engineer by the 25th."
        ],
        [
         "Reporting package",
-        "The month-end closeout package (Б3): act + timesheets + as-built documentation + delivery notes and certificates. Submitted by the 5th."
+        "The month-end closeout package (Б3): delivery notes, subcontractor and service certificates, other expenses, as-built documentation. Submitted to the Cost Engineer by the 3rd; work orders, machinery timesheet and fuel report - by the 2nd."
        ],
        [
         "Cumulative Works Register",
@@ -4861,7 +5130,7 @@
       "rows": [
        [
         "Site Manager",
-        "Submits the plan by the 25th, weekly timesheets and delivery notes, the reporting package by the 5th; explains deviations",
+        "Submits volumes and the schedule by the 22nd, work orders every Tuesday, documents for the month by the 2nd-3rd; explains deviations",
         "Timeliness and completeness of submissions; accuracy of volumes in the act"
        ],
        [
@@ -4905,7 +5174,7 @@
        ],
        [
         "4.2",
-        "PLANNING (by the 25th). The Site Manager submits the monthly plan: Б1 + Б2 + В1. PTD checks it against the checklist (see the \"PTD Review Checklist\" tab, Block A): 1) work names match the cost estimate exactly; 2) volumes are within the Cumulative Works Register's remaining balances; 3) works match the design and approved changes (Г1); 4) the schedule is technologically realistic: work sequences and links to other works; 5) material needs match volumes per the Е9 norms; 6) delivery lead times allow ordering on time. Review deadline - by the 28th."
+        "PLANNING (by the 22nd and by the 25th). The Site Manager submits the work volumes (БА) and schedule (Б2) to the Cost Engineer by the 22nd; the Cost Engineer prepares the Б1 plan with cost and codes and forwards it to the Finance Department by the 25th. If needed, PTD reconciles the plan with the design and Г1 changes (see the \"PTD Review Checklist\" tab, Block A): 1) work names match the cost estimate exactly; 2) volumes are within the Cumulative Works Register's remaining balances; 3) works match the design and approved changes (Г1); 4) the schedule is realistic; 5) material needs match volumes per the Е9 norms."
        ],
        [
         "4.3",
@@ -4917,7 +5186,7 @@
        ],
        [
         "4.5",
-        "MONTH-END CLOSEOUT (by the 5th). The Site submits the Б3 reporting package. PTD checks it against the checklist (Block B): 1) the act's arithmetic (volumes, totals); 2) names and units match the cost estimate; 3) actual work versus the monthly plan - deviations explained; 4) the cumulative register: nothing already closed is being re-closed and the remaining balance is not exceeded; 5) signatures of the Site Manager and Technical Supervision on every act; 6) CWAC: one for every concealed work of the month, with photos, certificates, and protocols (Г7); 7) machinery timesheets against the acts: any machinery \"that worked\" appears in the works; 8) material write-offs (M-29) against Е9 norms plus tolerance. Review deadline - by the 10th."
+        "MONTH-END CLOSEOUT (by the 2nd-3rd). The Site submits the Б3 reporting package to the Cost Engineer (copy - PTD); by the 5th the Cost Engineer prepares the УА. PTD checks it against the checklist (Block B): 1) the act's arithmetic (volumes, totals); 2) names and units match the cost estimate; 3) actual work versus the monthly plan - deviations explained; 4) the cumulative register: nothing already closed is being re-closed and the remaining balance is not exceeded; 5) signatures of the Site Manager and Technical Supervision on every act; 6) CWAC: one for every concealed work of the month, with photos, certificates, and protocols (Г7); 7) machinery timesheets against the acts: any machinery \"that worked\" appears in the works; 8) material write-offs (M-29) against Е9 norms plus tolerance. Review deadline - by the 10th."
        ],
        [
         "4.6",
@@ -4946,14 +5215,19 @@
       ],
       "rows": [
        [
-        "Monthly plan (Б1+Б2+В1) to PTD",
-        "by the 25th",
+        "Volumes (БА) + schedule (Б2) to the Cost Engineer",
+        "by the 22nd",
         "Site Manager"
        ],
        [
-        "Plan review, material ordering",
-        "by the 28th",
-        "PTD"
+        "Plan with cost and codes (Б1) to the Finance Department",
+        "by the 25th",
+        "Cost Engineer"
+       ],
+       [
+        "Work orders (НР): to the Cost Engineer / to the Finance Department with ЗВ",
+        "Tuesday / Wednesday by 16:00",
+        "Site Manager"
        ],
        [
         "Weekly timesheets + delivery notes to PTD",
@@ -4961,9 +5235,14 @@
         "Site Manager"
        ],
        [
-        "Reporting package (Б3) to PTD",
-        "by the 5th",
+        "Documents for the month (НР, В5, ПВ / Б3) to the Cost Engineer",
+        "by the 2nd / by the 3rd",
         "Site Manager"
+       ],
+       [
+        "Management act (УА)",
+        "by the 5th",
+        "Cost Engineer"
        ],
        [
         "Package review + technical verification note",
@@ -5040,7 +5319,7 @@
       ],
       "rows": [
        [
-        "Plan not submitted by the 25th",
+        "Volumes and schedule not submitted by the 22nd",
         "The next month is not funded, materials are not ordered"
        ],
        [
@@ -5094,7 +5373,7 @@
      },
      {
       "t": "p",
-      "text": "An internal PTD tool. Filled in for every plan (Block A, by the 28th) and every reporting package (Block B, by the 10th)."
+      "text": "Internal PTD tool. Under order Е10 the monthly plan is checked by the Cost Engineer (by the 25th); Block A - for reference, to reconcile with the design. Block B - for every reporting package (by the 10th)."
      },
      {
       "t": "table",
@@ -5108,7 +5387,7 @@
      },
      {
       "t": "h",
-      "text": "BLOCK A. MONTHLY PLAN REVIEW (by the 28th)"
+      "text": "BLOCK A. RECONCILING THE MONTHLY PLAN WITH THE DESIGN (for reference, plan - by the 25th)"
      },
      {
       "t": "table",
@@ -5297,7 +5576,8 @@
    "Е3",
    "Е9"
   ],
-  "updated": null
+  "updated": "23.08.2026",
+  "note": "The monthly cycle deadlines have been aligned with order Е10 (07.12.2026): volumes by the 22nd, plan by the 25th (Cost Engineer), budget by the 30th/31st, documents by the 2nd-3rd, УА by the 5th, verification note and reconciliation by the 10th."
  },
  {
   "index": "Е2",
@@ -5571,7 +5851,7 @@
        ],
        [
         "7.2",
-        "Every month the cost engineer submits a budget deviation report (line item / plan / actual / reason) - by the 10th."
+        "Every month the Cost Control Specialist reconciles plan/actual by cost item and facility codes based on the УА and the financial plan - by the 10th."
        ],
        [
         "7.3",
@@ -6145,7 +6425,7 @@
    "Е1",
    "Е9"
   ],
-  "updated": null
+  "updated": "03.08.2026"
  },
  {
   "index": "Е4",
@@ -6272,5 +6552,33 @@
   "sections": [],
   "related": [],
   "updated": null
+ },
+ {
+  "index": "Е10",
+  "slug": "e10",
+  "name": "Planning, Cost Control and Reporting Regulations",
+  "purpose": "New order: monthly rhythm 22 → 25 → 30/31 → 2–3 → 5 → 10, weekly work order cycle Tuesday → Wednesday",
+  "group": "Е",
+  "groupName": "Regulations",
+  "status": "ready",
+  "devOwner": null,
+  "drive": null,
+  "updated": "07.12.2026",
+  "from": "Approved by CEO",
+  "to": "all roles",
+  "term": "standing regulation",
+  "rhythm": [
+   "постійно"
+  ],
+  "sanction": "Where the site and the order differ, the order prevails.",
+  "sections": [],
+  "related": [
+   "БА",
+   "Б1",
+   "ФП",
+   "НР",
+   "УА",
+   "ДК"
+  ]
  }
 ]

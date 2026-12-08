@@ -39,7 +39,7 @@
   },
   {
    "t": "h",
-   "text": "3. PLANNING AND PROCUREMENT OF MATERIALS (by the 25th)"
+   "text": "3. PLANNING, BUDGET AND PROCUREMENT (by the 22nd, 25th and 30th/31st)"
   },
   {
    "t": "table",
@@ -47,15 +47,15 @@
    "rows": [
     [
      "3.1",
-     "Monthly, by the 25th, the Site Manager submits to the PTD the works plan (form Б1), the schedule (Б2), and the material requirements with delivery dates (В1) for the following month."
+     "Monthly, by the 22nd, the Site Manager / Site Foreman submits to the Cost Engineer the work volumes for the next month (БА: list of works and volumes without cost; works outside the cost estimate - separately) and the schedule (Б2)."
     ],
     [
      "3.2",
-     "The PTD reviews the plan by the 28th: item names and quantities against the cost estimate, compliance with the design, feasibility of the schedule, and materials against norms. If there are issues, the plan is returned to the Site Manager for correction within 1 business day. Without an approved plan, the month is not financed."
+     "By the 25th, the Cost Engineer prepares the works plan (Б1) with cost, materials, machinery, cost item codes and facility codes and forwards Б1 and Б2 to the Finance Department. The plan is approved by the Executive Director (or the person acting in that role). Without an approved plan, the month is not financed."
     ],
     [
      "3.3",
-     "Based on the approved plan, the PTD prepares a specification for the Procurement Dept: material quantities, the delivery schedule to the site, and maximum prices."
+     "By the 30th/31st, the Finance Department prepares the overall budget (financial plan, ФП) for the next month: facility → code → amount, weekly breakdown, reserve for additional works. Approved by the General Director; Site Managers receive their limits for information."
     ],
     [
      "3.4",
@@ -67,7 +67,19 @@
     ],
     [
      "3.6",
-     "Ongoing requests during the month are made using form В1, no later than the delivery lead time before the date the material is needed. Unplanned materials (due to a change in scope or design) may only be requested via a Change Request (Г1)."
+     "Ongoing material requests (В1) are submitted by the Site Foreman to the Procurement Dept every Tuesday by 13:00 - only within the approved plan. Exceeding the plan - only via a plan adjustment; unplanned materials (due to a change in scope or design) - via a Change Request (Г1)."
+    ],
+    [
+     "3.7",
+     "Any works (main or additional) are performed only if there is an approved cost estimate."
+    ],
+    [
+     "3.8",
+     "Additional works: site request (Г1) → additional estimate (ДК) from the Cost Engineer within 3 business days → approval by the General Director → inclusion in Б1, Б2 and permission to start works."
+    ],
+    [
+     "3.9",
+     "Emergency works: verbal permission from the General Director, ДК - within 2 business days."
     ]
    ]
   },
@@ -89,11 +101,11 @@
     ],
     [
      "4.3",
-     "By the 5th of the following month, the Site Manager submits to the PTD the handover package (Б3): the certificate of completed works, a report on materials used, the full set of as-built documentation and Concealed Works Acceptance Certificates signed by Technical Supervision, and machinery timesheets (В5). The PTD does not accept documents without Technical Supervision's signature for review."
+     "By the 2nd of the following month, the Site Manager submits to the Cost Engineer the last work orders (НР), the machinery timesheet for the month (В5) and the fuel report (ПВ); by the 3rd - the reporting package (Б3): delivery notes, subcontractor and service certificates, other expenses, as-built documentation signed by Technical Supervision (copy - PTD). By the 5th, the Cost Engineer prepares the management act (УА) with a plan/actual block."
     ],
     [
      "4.4",
-     "By the 10th, the PTD checks the actual quantities against the cost estimate and the Cumulative Works Register, and the completeness of documents; prepares the KB-2v certificate and M-29 form; and, for the month, the Technical Verification Note by the 10th. Errors or missing documents are returned in writing to the Site Manager for rework (2 business days)."
+     "By the 10th, the PTD checks the actual quantities against the cost estimate and the Cumulative Works Register, and the completeness of documents; prepares the KB-2v certificate and M-29 form; and, for the month, the Technical Verification Note by the 10th. By the 10th, the Cost Control Specialist reconciles plan/actual by codes based on the УА and the financial plan. Errors or missing documents are returned in writing to the Site Manager for rework (2 business days)."
     ]
    ]
   },
@@ -107,7 +119,7 @@
    "rows": [
     [
      "5.1",
-     "The Head of Client's Service compiles the payment register only from certificates verified by the PTD and approves payments within their limit."
+     "The Finance Department pays only expenses included in the financial plan (ФП); unplanned ones - by a separate decision of the General Director. The Head of Client's Service approves certificates and payments within their limit."
     ],
     [
      "5.2",
@@ -115,7 +127,15 @@
     ],
     [
      "5.3",
-     "Payment is not made if: there is no contract in the register; there is no Technical Supervision signature; there is no Technical Verification Note for the month; works were performed in suspended zones (Г4) or without a Change Request (Г1); or a claim-related withholding (Г8) is in effect."
+     "Payment is not made if: there is no contract in the register; there is no Technical Supervision signature; there is no Technical Verification Note for the month; works were performed in suspended zones (Г4) or without a Change Request (Г1); a claim-related withholding (Г8) is in effect; there is no approved ДК for additional works; or the expense is not provided for in the financial plan."
+    ],
+    [
+     "5.4",
+     "Weekly branch: every Tuesday by the end of the day, the Site Manager submits work orders (НР) to the Cost Engineer, who checks only their composition and volumes; every Wednesday by 16:00, the checked work orders together with the expense request (ЗВ) go to the Finance Department. Only work orders checked by the Cost Engineer are included in the Finance Department's register."
+    ],
+    [
+     "5.5",
+     "Who approves: the Executive Director (or the person acting in that role) - the monthly works plan (Б1); the General Director - additional estimates (ДК), the financial plan (ФП), the management act (УА)."
     ]
    ]
   },
@@ -143,7 +163,7 @@
    "rows": [
     [
      "7.1",
-     "Unit heads bear personal responsibility for meeting deadlines (the 25th and the 5th). Delays are escalated automatically: 1 day - reminder; 2-3 days - unit head; 4-10 days - Head of Client's Service and a meeting; over 10 days - General Director."
+     "Unit heads bear personal responsibility for meeting deadlines (the 22nd, 25th, 2nd-3rd, 5th and 10th, Tuesday and Wednesday). Delays are escalated automatically: 1 day - reminder; 2-3 days - unit head; 4-10 days - Head of Client's Service and a meeting; over 10 days - General Director."
     ],
     [
      "7.2",

@@ -135,6 +135,38 @@
   "Е9": {
    "slug": "e9",
    "name": "Material Write-off Factors"
+  },
+  "БА": {
+   "slug": "ba",
+   "name": "Monthly Work Volumes"
+  },
+  "ФП": {
+   "slug": "fp",
+   "name": "Overall Budget (Financial Plan)"
+  },
+  "НР": {
+   "slug": "nr",
+   "name": "Work Order (Weekly)"
+  },
+  "ЗВ": {
+   "slug": "zv",
+   "name": "Expense Request"
+  },
+  "ПВ": {
+   "slug": "pv",
+   "name": "Fuel Report"
+  },
+  "УА": {
+   "slug": "ua",
+   "name": "Management Act"
+  },
+  "ДК": {
+   "slug": "dk",
+   "name": "Additional Estimate"
+  },
+  "Е10": {
+   "slug": "e10",
+   "name": "Planning, Cost Control and Reporting Regulations"
   }
  },
  "terms": {

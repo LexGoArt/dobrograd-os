@@ -7,9 +7,8 @@
    {
     "title": "Зона відповідальності",
     "items": [
-     "By the 5th, submits the handover package with technical supervision signatures to the PTD.",
-     "TECHNICAL SUPERVISION",
-     "Continuously monitors the quality of works and materials directly on site."
+     "Strategic leadership, budget, and top-level decisions.",
+     "Approves additional estimates (ДК), the financial plan (ФП) and the management act (УА) under order Е10."
     ]
    }
   ],
@@ -22,16 +21,88 @@
    "Г5",
    "Г8",
    "Д1",
-   "Д5"
+   "Д5",
+   "ДК",
+   "ФП",
+   "УА"
   ],
   "icon": "building",
   "cardName": "General Director",
   "short": "strategy, budget, and top-level decisions",
   "tagline": "Strategic leadership, budget, and top-level decisions.",
-  "chain": [],
+  "chain": [
+   {
+    "name": "Executive Director",
+    "why": "approval of the works plan Б1 by the 25th.",
+    "icon": "flag",
+    "slug": "vykonavchyi-dyrektor"
+   }
+  ],
   "faq": [],
   "asked": [],
   "boss": null
+ },
+ {
+  "slug": "vykonavchyi-dyrektor",
+  "title": "Executive Director",
+  "cardName": "Executive Director",
+  "group": "Керівництво",
+  "icon": "flag",
+  "boss": "gd",
+  "short": "approval of the monthly plan",
+  "tagline": "Executive Director (or the person acting in that role): approves the monthly works plan (Б1) by the 25th and monitors compliance with the order.",
+  "sections": [
+   {
+    "title": "Зона відповідальності",
+    "items": [
+     "Approves the monthly works plan (Б1) by the 25th.",
+     "Monitors compliance with the order \"Planning, Cost Control and Reporting Regulations\" (Е10)."
+    ]
+   },
+   {
+    "title": "Обовʼязки",
+    "items": [
+     "Review and approve the works plan with cost and codes (Б1) prepared by the Cost Engineer.",
+     "Return the plan for revision with written comments.",
+     "Monitor compliance with the monthly and weekly cycle deadlines by all units."
+    ]
+   },
+   {
+    "title": "Взаємодія",
+    "items": [
+     "Cost Engineer - works plan Б1 with cost and codes.",
+     "Finance Department - plan Б1 + schedule Б2 for the financial plan.",
+     "General Director - reporting on compliance with the order."
+    ]
+   }
+  ],
+  "kpi": "Monthly works plan approved by the 25th; not a single month without an approved plan.",
+  "submits": [],
+  "receives": [
+   "Б1"
+  ],
+  "chain": [
+   {
+    "name": "Cost Engineer",
+    "why": "works plan Б1 with cost and codes.",
+    "icon": "calculator",
+    "slug": "koshtorysnyk"
+   },
+   {
+    "name": "Finance Department",
+    "why": "plan Б1 + schedule Б2 for the financial plan.",
+    "icon": "coins",
+    "slug": "finviddil"
+   },
+   {
+    "name": "General Director",
+    "why": "reporting on compliance with the order.",
+    "icon": "building",
+    "slug": "gd"
+   }
+  ],
+  "faq": [],
+  "asked": []
  },
  {
   "slug": "ksz",
@@ -173,7 +244,7 @@
     "term": "1 business day"
    }
   ],
-  "boss": null
+  "boss": "gd"
  },
  {
   "slug": "proektna-grupa",
@@ -252,7 +323,7 @@
   ],
   "faq": [],
   "asked": [],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "vtv",
@@ -301,10 +372,7 @@
    "Г8"
   ],
   "receives": [
-   "Б1",
-   "Б2",
    "Б3",
-   "В1",
    "В3",
    "В4",
    "В5",
@@ -352,10 +420,6 @@
    }
   ],
   "faq": [
-   {
-    "q": "What do I check in the monthly plan?",
-    "a": "Checklist, block А: names as per the cost estimate, scope within the balances of the cumulative register, compliance with the project and Г1 changes, realistic schedule, materials as per Е9 norms. Deadline - by the 28th."
-   },
    {
     "q": "What to do with an overrun?",
     "a": "The line item is excluded from confirmation; the Site Manager receives a written request for explanation (2 business days). A legitimate change - via Г1 the following month; without explanation - not paid, Г9; if the contractor is at fault - Г8."
@@ -421,7 +485,7 @@
     "term": "1 business day"
    }
   ],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "koshtorysnyk",
@@ -430,6 +494,9 @@
    {
     "title": "Зона відповідальності",
     "items": [
+     "Receives the БА volumes and Б2 schedule from the site by the 22nd; prepares the Б1 works plan with cost and codes by the 25th and forwards it to the Finance Department.",
+     "Every Tuesday checks the composition and volumes of works in the НР work orders (does not forward work orders to the Finance Department).",
+     "Prepares additional estimates (ДК) and maintains the estimates register; by the 5th - the management act (УА).",
      "Prepares cost estimates based on design documentation.",
      "Verifies the cost of works, materials, machinery, and services.",
      "Builds the basis for the budget, financing schedule, and payment register.",
@@ -459,14 +526,25 @@
     ]
    }
   ],
-  "kpi": "Cost estimate issued within the standard deadline; 100% of actual/estimate deviations with an explained cause; price database up to date (updated monthly).",
+  "kpi": "Б1 plan by the 25th and УА by the 5th - without delays; work orders checked every Tuesday; ДК within 3 business days (emergency - 2); 100% of variances with an explained cause.",
   "group": "Служба замовника",
-  "submits": [],
-  "receives": [],
+  "submits": [
+   "Б1",
+   "ДК",
+   "УА"
+  ],
+  "receives": [
+   "БА",
+   "Б2",
+   "НР",
+   "Б3",
+   "В5",
+   "ПВ"
+  ],
   "icon": "calculator",
   "cardName": "Cost Engineer",
   "short": "cost estimates and price control",
-  "tagline": "Cost estimates, price control, and the budget deviation report.",
+  "tagline": "Receives volumes and the schedule by the 22nd, prepares the Б1 plan with cost and codes by the 25th, checks work orders every Tuesday, maintains additional estimates, and by the 5th - the management act.",
   "chain": [
    {
     "name": "PTD",
@@ -481,10 +559,10 @@
     "slug": "proektna-grupa"
    },
    {
-    "name": "Finance Division",
-    "why": "budget, financing schedule, payment register.",
+    "name": "Finance Department",
+    "why": "plan Б1 + schedule Б2 by the 25th, management act УА by the 5th.",
     "icon": "coins",
-    "slug": null
+    "slug": "finviddil"
    },
    {
     "name": "Head of Service",
@@ -502,6 +580,12 @@
   "faq": [],
   "asked": [
    {
+    "what": "Additional estimate (ДК) for additional works",
+    "who": "Site Manager (with Г1)",
+    "whom": "Cost Engineer",
+    "term": "3 business days; emergency - 2"
+   },
+   {
     "what": "Cost estimate, rate, cost verification",
     "who": "PM, Head of CS, CEO, finance division",
     "whom": "Cost engineer (via Head of PTD)",
@@ -514,7 +598,71 @@
     "term": "2 business days"
    }
   ],
-  "boss": null
+  "boss": "vtv"
+ },
+ {
+  "slug": "kontrol-vytrat",
+  "title": "Cost Control Specialist",
+  "cardName": "Cost Control",
+  "group": "Служба замовника",
+  "icon": "scale",
+  "boss": "gd",
+  "short": "plan/actual reconciliation by codes",
+  "tagline": "Checks the completeness of the package before the management act and reconciles plan/actual by cost item and facility codes by the 10th.",
+  "sections": [
+   {
+    "title": "Зона відповідальності",
+    "items": [
+     "Checks the completeness of the site's document package before the management act (УА) is prepared.",
+     "Reconciles plan/actual by cost item and facility codes."
+    ]
+   },
+   {
+    "title": "Обовʼязки",
+    "items": [
+     "By the 5th, check that the site package is complete (НР, В5, ПВ, Б3) before the УА is prepared.",
+     "By the 10th, reconcile plan/actual by codes based on the УА and the financial plan (ФП).",
+     "Report the reconciliation results to the General Director with the reasons for variances."
+    ]
+   },
+   {
+    "title": "Взаємодія",
+    "items": [
+     "Cost Engineer - management act УА, plan Б1.",
+     "Finance Department - financial plan ФП, payment register.",
+     "General Director - plan/actual reconciliation results."
+    ]
+   }
+  ],
+  "kpi": "Plan/actual reconciliation by the 10th; 100% of variances with an explained reason.",
+  "submits": [],
+  "receives": [
+   "УА",
+   "ФП",
+   "Б3"
+  ],
+  "chain": [
+   {
+    "name": "Cost Engineer",
+    "why": "management act УА, plan Б1.",
+    "icon": "calculator",
+    "slug": "koshtorysnyk"
+   },
+   {
+    "name": "Finance Department",
+    "why": "financial plan ФП, payment register.",
+    "icon": "coins",
+    "slug": "finviddil"
+   },
+   {
+    "name": "General Director",
+    "why": "plan/actual reconciliation results.",
+    "icon": "building",
+    "slug": "gd"
+   }
+  ],
+  "faq": [],
+  "asked": []
  },
  {
   "slug": "tehnahliad",
@@ -620,7 +768,7 @@
     "term": "2 business days"
    }
   ],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "mehanik",
@@ -633,7 +781,8 @@
      "Records engine hours, fuel, downtime, technical condition, and repair needs.",
      "Verifies the justification for deploying equipment to specific works.",
      "Monitors the handover of equipment under responsibility and its return.",
-     "Prepares equipment cost data for the PTD, cost engineer, and Head of Service."
+     "Prepares equipment cost data for the PTD, cost engineer, and Head of Service.",
+     "By the 2nd - machinery timesheet for the month with engine hours allocated by facility; control of the fuel report (ПВ)."
     ]
    },
    {
@@ -662,7 +811,8 @@
   "group": "Служба замовника",
   "submits": [
    "В4",
-   "В5"
+   "В5",
+   "ПВ"
   ],
   "receives": [
    "В2"
@@ -721,7 +871,7 @@
     "term": "2 business days"
    }
   ],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "inzhener-tb",
@@ -809,7 +959,7 @@
     "term": "1 business day"
    }
   ],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "laborant",
@@ -902,7 +1052,7 @@
     "term": "1 business day"
    }
   ],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "kp",
@@ -1016,7 +1166,7 @@
     "term": "1 business day"
    }
   ],
-  "boss": null
+  "boss": "ksz"
  },
  {
   "slug": "nachalnyk-dilnytsi",
@@ -1029,7 +1179,8 @@
      "Coordinates site foremen, contractors, crews, machinery, materials and the work front.",
      "Ensures work is performed according to the schedule, work orders and approved assignments.",
      "Controls the transfer, use and safekeeping of inventory items on site.",
-     "Reports to the Project Manager on progress, issues, needs and deviations."
+     "Reports to the Project Manager on progress, issues, needs and deviations.",
+     "Submits the БА volumes and Б2 schedule by the 22nd; НР work orders every Tuesday; checked НР + ЗВ request to the Finance Department every Wednesday by 16:00; ПВ and В5 for the month by the 2nd; Б3 by the 3rd."
     ]
    },
    {
@@ -1053,22 +1204,26 @@
      "Project Manager - tasks, schedule, issues, reporting.",
      "Site Foreman - daily work execution, crews, quality, volumes.",
      "Mechanic - machinery, fuel, engine hours, downtime.",
-     "PTD - work orders, certificates, as-built documentation, volumes, monthly packages (by the 25th and by the 5th).",
+     "Cost Engineer - БА volumes and Б2 schedule by the 22nd, НР work orders every Tuesday, documents for the month by the 2nd-3rd.",
      "Contractors / crews - work front, inventory items, deadlines, responsibility."
     ]
    }
   ],
-  "kpi": "Schedule adherence, deviations up to 5 business days; as-built documentation kept in parallel with works; monthly plan by the 25th and reporting package by the 5th - without violations.",
+  "kpi": "Schedule adherence, deviations up to 5 business days; as-built documentation kept in parallel with works; volumes and schedule by the 22nd, work orders weekly, documents for the month by the 2nd-3rd - without violations.",
   "group": "Штаб проєкту",
   "submits": [
-   "Б1",
+   "БА",
    "Б2",
+   "НР",
+   "ЗВ",
+   "ПВ",
+   "В5",
    "Б3",
    "В1",
    "В2",
    "В3",
-   "В5",
    "В6",
+   "Г1",
    "Г2",
    "Г6",
    "Д3",
@@ -1081,7 +1236,7 @@
   "icon": "clipboard-list",
   "cardName": "Site Manager",
   "short": "daily site organization",
-  "tagline": "Daily site organization: plan by the 25th, reporting package by the 5th, timesheets every Friday.",
+  "tagline": "Daily site organization: volumes and schedule by the 22nd, work orders every Tuesday, documents for the month by the 2nd-3rd.",
   "chain": [
    {
     "name": "Project Manager",
@@ -1102,25 +1257,31 @@
     "slug": "mehanik"
    },
    {
-    "name": "PTD",
-    "why": "work orders, certificates, as-built documentation, volumes, monthly packages (by the 25th and by the 5th).",
-    "icon": "folder-check",
-    "slug": "vtv"
+    "name": "Cost Engineer",
+    "why": "БА volumes and Б2 schedule by the 22nd, НР work orders every Tuesday, documents for the month by the 2nd-3rd.",
+    "icon": "calculator",
+    "slug": "koshtorysnyk"
    },
    {
     "name": "Contractors / crews",
     "why": "work front, inventory items, deadlines, responsibility.",
     "icon": "users",
     "slug": "brygady"
+   },
+   {
+    "name": "Finance Department",
+    "why": "checked НР work orders + ЗВ request every Wednesday by 16:00.",
+    "icon": "coins",
+    "slug": "finviddil"
    }
   ],
   "faq": [
    {
     "q": "What are my main deadlines?",
-    "a": "By 8:30 - headcount to the chat; every Friday by 17:00 - plan vs actual and photo report, by 18:00 - timesheets and delivery notes; by the 25th - the monthly plan (Б1+Б2+В1); by the 5th - the reporting package (Б3)."
+    "a": "By 8:30 - headcount to the chat; Tuesday by the end of the day - work orders to the Cost Engineer; Wednesday by 16:00 - checked work orders + ЗВ to the Finance Department; Friday by 17:00 - plan vs actual and photo report, by 18:00 - timesheets and delivery notes; by the 22nd - volumes and schedule (БА+Б2); by the 2nd - work orders, machinery timesheet and fuel for the month; by the 3rd - the reporting package (Б3)."
    },
    {
-    "q": "What happens if the plan isn't submitted by the 25th?",
+    "q": "What happens if volumes and the schedule aren't submitted by the 22nd?",
     "a": "The following month is not funded and materials are not ordered. This is the most costly mistake of the month."
    },
    {
@@ -1164,7 +1325,7 @@
     "term": "2 business days"
    }
   ],
-  "boss": null
+  "boss": "kp"
  },
  {
   "slug": "prorab",
@@ -1177,7 +1338,8 @@
      "Organizes the work of crews, contractors, machinery and materials within the assigned task.",
      "Controls quality, technology, volumes and daily work execution.",
      "Records actually completed works, needs, issues and deviations.",
-     "Passes data to the Site Manager and PTD for certificates, work orders, volumes and reporting."
+     "Passes data to the Site Manager and PTD for certificates, work orders, volumes and reporting.",
+     "Submits material requests (В1) every Tuesday by 13:00 - only within the approved plan; submits work orders (НР) and volumes (БА) in place of the Site Manager."
     ]
    },
    {
@@ -1205,6 +1367,8 @@
   "group": "Штаб проєкту",
   "submits": [
    "В1",
+   "НР",
+   "БА",
    "В2",
    "В3",
    "Д4"
@@ -1272,7 +1436,7 @@
     "term": "1 business day"
    }
   ],
-  "boss": null
+  "boss": "nachalnyk-dilnytsi"
  },
  {
   "slug": "brygady",
@@ -1358,7 +1522,7 @@
   ],
   "faq": [],
   "asked": [],
-  "boss": null
+  "boss": "prorab"
  },
  {
   "slug": "zakupivli",
@@ -1367,7 +1531,9 @@
   "sections": [
    {
     "title": "Зона відповідальності",
-    "items": []
+    "items": [
+     "Accepts material requests (В1) every Tuesday by 13:00 - only within the approved plan Б1."
+    ]
    }
   ],
   "kpi": null,
@@ -1383,6 +1549,78 @@
   "chain": [],
   "faq": [],
   "asked": [],
-  "boss": null
+  "boss": "gd"
+ },
+ {
+  "slug": "finviddil",
+  "title": "Finance Department",
+  "cardName": "Finance Department",
+  "group": "Сервісні підрозділи",
+  "icon": "coins",
+  "boss": "gd",
+  "short": "financial plan, register and payments",
+  "tagline": "Receives Б1 and Б2 on the 25th, prepares the financial plan by the 30th/31st, accepts work orders and expense requests every Wednesday, pays only within the financial plan.",
+  "sections": [
+   {
+    "title": "Зона відповідальності",
+    "items": [
+     "Prepares the overall budget (financial plan, ФП) for the next month.",
+     "Maintains the general payment register.",
+     "Pays only expenses provided for in the financial plan."
+    ]
+   },
+   {
+    "title": "Обовʼязки",
+    "items": [
+     "On the 25th, receive the works plan (Б1) and schedule (Б2) from the Cost Engineer.",
+     "By the 30th/31st, prepare the financial plan (ФП): facility → code → amount, weekly breakdown, reserve for additional works; submit it to the General Director for approval.",
+     "Communicate the financial plan limits to the Site Managers for information.",
+     "Every Wednesday by 16:00, accept the checked work orders (НР) together with expense requests (ЗВ) and enter them into the general register.",
+     "Do not include work orders not checked by the Cost Engineer in the register.",
+     "Pay unplanned expenses only by a separate decision of the General Director."
+    ]
+   },
+   {
+    "title": "Взаємодія",
+    "items": [
+     "Cost Engineer - plan Б1 + schedule Б2, management act УА.",
+     "Site Manager - checked work orders НР + expense requests ЗВ every Wednesday.",
+     "General Director - approval of the financial plan ФП, unplanned expenses."
+    ]
+   }
+  ],
+  "kpi": "Financial plan by the 30th/31st; 100% of payments - within the financial plan or by a separate decision of the General Director; register updated every Wednesday.",
+  "submits": [
+   "ФП"
+  ],
+  "receives": [
+   "Б1",
+   "Б2",
+   "НР",
+   "ЗВ",
+   "УА"
+  ],
+  "chain": [
+   {
+    "name": "Cost Engineer",
+    "why": "plan Б1 + schedule Б2, management act УА.",
+    "icon": "calculator",
+    "slug": "koshtorysnyk"
+   },
+   {
+    "name": "Site Manager",
+    "why": "checked work orders НР + expense requests ЗВ every Wednesday.",
+    "icon": "clipboard-list",
+    "slug": "nachalnyk-dilnytsi"
+   },
+   {
+    "name": "General Director",
+    "why": "approval of the financial plan ФП, unplanned expenses.",
+    "icon": "building",
+    "slug": "gd"
+   }
+  ],
+  "faq": [],
+  "asked": []
  }
 ]
